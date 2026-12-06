@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-synthetic-common",
+  "title": "Observer Fleet synthetic fixture envelope",
+  "type": "object",
+  "required": ["dataClassification"],
+  "properties": {
+    "dataClassification": { "const": "synthetic" }
+  },
+  "additionalProperties": true
+}

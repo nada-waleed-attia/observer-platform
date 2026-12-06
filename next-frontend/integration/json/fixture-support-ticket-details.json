@@ -1,0 +1,140 @@
+{
+  "dataClassification": "synthetic",
+  "tickets": {
+    "SYN-TICKET-001": {
+      "ticketNumber": "SYN-TICKET-001",
+      "title": "Tracking unit inspection",
+      "problem": "A tracking unit stopped reporting. Synthetic support ticket; no real vehicle or support team is contacted.",
+      "conversation": [
+        {
+          "senderName": "Nile Logistics",
+          "senderRole": "customer",
+          "message": "Please check this vehicle.",
+          "createdAt": "2026-11-15T09:00:00.000Z"
+        }
+      ],
+      "activityHistory": [
+        {
+          "action": "created",
+          "byName": "Nile Logistics",
+          "createdAt": "2026-11-15T09:00:00.000Z",
+          "details": "Support ticket created from synthetic fixture."
+        }
+      ]
+    },
+    "SYN-TICKET-002": {
+      "ticketNumber": "SYN-TICKET-002",
+      "title": "Device power connection check",
+      "problem": "Review the device power connection. Synthetic support ticket; no real vehicle or support team is contacted.",
+      "conversation": [
+        {
+          "senderName": "Nile Logistics",
+          "senderRole": "customer",
+          "message": "Please review the device power connection.",
+          "createdAt": "2026-11-13T13:15:00.000Z"
+        },
+        {
+          "senderName": "Observer Support",
+          "senderRole": "support",
+          "message": "The connection is being reviewed.",
+          "createdAt": "2026-11-14T08:30:00.000Z"
+        }
+      ],
+      "activityHistory": [
+        {
+          "action": "created",
+          "byName": "Nile Logistics",
+          "createdAt": "2026-11-13T13:15:00.000Z",
+          "details": "Support ticket created from synthetic fixture."
+        },
+        {
+          "action": "working",
+          "byName": "Observer Support",
+          "createdAt": "2026-11-14T08:30:00.000Z",
+          "details": "Synthetic connection review started"
+        }
+      ]
+    },
+    "SYN-TICKET-003": {
+      "ticketNumber": "SYN-TICKET-003",
+      "title": "Fuel sensor calibration",
+      "problem": "Synthetic support ticket. No real vehicle or support team is contacted.",
+      "conversation": [
+        {
+          "senderName": "Nile Logistics",
+          "senderRole": "customer",
+          "message": "Please check this vehicle.",
+          "createdAt": "2026-11-17T07:00:00.000Z"
+        }
+      ],
+      "activityHistory": [
+        {
+          "action": "created",
+          "byName": "Nile Logistics",
+          "createdAt": "2026-11-17T07:00:00.000Z",
+          "details": "Support ticket created from synthetic fixture."
+        }
+      ]
+    },
+    "SYN-TICKET-004": {
+      "ticketNumber": "SYN-TICKET-004",
+      "title": "Technician visit and unit review",
+      "problem": "A technician visit is awaiting unit completion and review. Synthetic support ticket; no real vehicle or support team is contacted.",
+      "conversation": [
+        {
+          "senderName": "Nile Logistics",
+          "senderRole": "customer",
+          "message": "Please coordinate a technician visit.",
+          "createdAt": "2026-11-17T07:30:00.000Z"
+        }
+      ],
+      "activityHistory": [
+        {
+          "action": "created",
+          "byName": "Nile Logistics",
+          "createdAt": "2026-11-17T07:30:00.000Z",
+          "details": "Support ticket created from synthetic fixture."
+        },
+        {
+          "action": "onsite_request",
+          "byName": "Observer Support",
+          "createdAt": "2026-11-17T09:15:00.000Z",
+          "details": "Synthetic onsite visit requested"
+        }
+      ]
+    },
+    "SYN-TICKET-005": {
+      "ticketNumber": "SYN-TICKET-005",
+      "title": "Restore device reporting",
+      "problem": "Device reporting was restored after a connection check. Synthetic support ticket; no real vehicle or support team is contacted.",
+      "conversation": [
+        {
+          "senderName": "Nile Logistics",
+          "senderRole": "customer",
+          "message": "Please check why this device stopped reporting.",
+          "createdAt": "2026-11-16T10:00:00.000Z"
+        },
+        {
+          "senderName": "Observer Support",
+          "senderRole": "support",
+          "message": "The connection check is complete.",
+          "createdAt": "2026-11-16T16:00:00.000Z"
+        }
+      ],
+      "activityHistory": [
+        {
+          "action": "created",
+          "byName": "Nile Logistics",
+          "createdAt": "2026-11-16T10:00:00.000Z",
+          "details": "Support ticket created from synthetic fixture."
+        },
+        {
+          "action": "resolved",
+          "byName": "Observer Support",
+          "createdAt": "2026-11-16T16:00:00.000Z",
+          "details": "Synthetic connection issue resolved"
+        }
+      ]
+    }
+  }
+}

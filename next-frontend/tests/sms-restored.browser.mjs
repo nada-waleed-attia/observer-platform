@@ -1,0 +1,141 @@
+import assert from "node:assert/strict";
+import path from "node:path";
+import { mkdir, writeFile, readFile, readdir } from "node:fs/promises";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url), { BrowserPipe } = require("./helpers/sms-cdp-pipe.cjs");
+const out = path.resolve(process.env.OBSERVER_SMS_TEST_OUTPUT || ".next/diagnostics/sms-polish"); await mkdir(out, { recursive: true });
+const fixture = async name => JSON.parse(await readFile(path.resolve('integration/json', name), 'utf8'));
+const fixtures = { units: (await fixture('fixture-sms-units.json')).units, contacts: (await fixture('fixture-sms-contacts.json')).contacts, messages: (await fixture('fixture-sms-messages.json')).messages, quota: (await fixture('fixture-sms-quota.json')).settings };
+const cairoDay = value => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(value));
+const month = cairoDay(new Date()).slice(0, 7), initialSimulations = fixtures.messages.filter(row => row.status === 'simulated' && cairoDay(row.createdAt).startsWith(month)).length;
+const initialUsage = fixtures.messages.filter(row => ['simulated', 'sent'].includes(row.status)).length;
+await mkdir(path.join(out, "tmp"), { recursive: true }); process.env.TEMP = path.join(out, "tmp"); process.env.TMP = path.join(out, "tmp");
+const browser = new BrowserPipe(path.join(out, "profile")); let sid;
+const mutations = [], exceptions = [], downloads = [], failures = [];
+const evaluate = expression => browser.evaluate(sid, expression);
+async function wait(expression) { for (let attempt = 0; attempt < 120; attempt++) { if (await evaluate(`Boolean(${expression})`)) return; await new Promise(resolve => setTimeout(resolve, 250)); } throw Error(`Timeout ${expression}\n${await evaluate("document.body.innerText.slice(-1200)")}`); }
+async function field(selector, value) { await evaluate(`(()=>{const field=document.querySelector(${JSON.stringify(selector)});Object.getOwnPropertyDescriptor(Object.getPrototypeOf(field),'value').set.call(field,${JSON.stringify(value)});field.dispatchEvent(new Event(field.tagName==='SELECT'?'change':'input',{bubbles:true}));})()`); }
+async function pick(label, value) {
+  await evaluate(`document.querySelector('[role=combobox][aria-label="${label}"]').click()`);
+  await wait('document.querySelector(".sms-select-popup")');
+  await evaluate(`document.querySelector('.sms-select-popup [data-value="${value}"]').click()`);
+  await wait('!document.querySelector(".sms-select-popup")');
+}
+async function key(keyName) { await browser.send('Input.dispatchKeyEvent', { type: 'keyDown', key: keyName }, sid); await browser.send('Input.dispatchKeyEvent', { type: 'keyUp', key: keyName }, sid); }
+async function shot(name) { await writeFile(path.join(out, `${name}.png`), Buffer.from((await browser.send("Page.captureScreenshot", { format: "png" }, sid)).data, "base64")); }
+try {
+  const { targetId } = await browser.send("Target.createTarget", { url: "about:blank" }); sid = (await browser.send("Target.attachToTarget", { targetId, flatten: true })).sessionId;
+  await browser.send("Page.enable", {}, sid); await browser.send("Runtime.enable", {}, sid);
+  await browser.send("Network.enable", {}, sid);
+  await browser.send("Browser.setDownloadBehavior", { behavior: "allow", downloadPath: out, eventsEnabled: true });
+  browser.on(event => {
+    if (event.method.startsWith("Browser.download")) downloads.push({ method: event.method, ...event.params });
+    if (event.method === "Network.loadingFailed") failures.push(event.params);
+    if (event.method === "Runtime.exceptionThrown") exceptions.push(event.params.exceptionDetails.text);
+    if (event.method !== "Fetch.requestPaused") return;
+    const { requestId, request } = event.params;
+    if (request.method !== "GET") {
+      mutations.push({ method: request.method, url: request.url });
+      void browser.send("Fetch.fulfillRequest", { requestId, responseCode: 400, responseHeaders: [{ name: "content-type", value: "application/json" }], body: Buffer.from(JSON.stringify({ error: "Outbound and persistence mutations are blocked by the browser test." })).toString("base64") }, event.sessionId).catch(() => {});
+    } else void browser.send("Fetch.continueRequest", { requestId }, event.sessionId).catch(() => {});
+  });
+  await browser.send("Page.navigate", { url: "http://127.0.0.1:3001/login.html" }, sid); await wait('document.readyState==="complete"');
+  assert.equal(await evaluate("fetch('/api/development/session',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:'admin@gmail.com',password:'nada12',accountType:'employee',employeeRole:'technical_support'})}).then(r=>r.ok)"), true);
+  await evaluate("localStorage.removeItem('observer:sms-preview:v1:SYN-USER-ADMIN-NADA')");
+  await browser.send("Fetch.enable", { patterns: [{ urlPattern: "*api/sms/*" }, { urlPattern: "*api/contacts*" }] }, sid);
+  await browser.send("Page.navigate", { url: "http://127.0.0.1:3001/sms.html" }, sid);
+  await wait('document.querySelector(".sms-restored") && document.querySelectorAll(".sms-section-tabs [role=tab]").length===4');
+  assert.equal(await evaluate('document.querySelector(".sms-section-tabs [aria-selected=true]").innerText'), "Send message");
+  assert.equal(await evaluate('getComputedStyle(document.querySelector(".operations-hero-logo")).objectFit'), 'contain');
+  assert.ok(await evaluate('document.querySelector(".operations-hero-brand h1").getBoundingClientRect().left>document.querySelector(".operations-hero-logo").getBoundingClientRect().right'));
+  const panes = await evaluate('[...document.querySelectorAll(".sms-transfer-pane")].map(node=>{const r=node.getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height};})');
+  assert.equal(panes.length, 2); assert.ok(panes[1].x > panes[0].x + panes[0].width); assert.ok(Math.abs(panes[0].y - panes[1].y) < 2);
+  await wait(`document.querySelectorAll('[data-list=available] .sms-transfer-row').length===${fixtures.units.length}`);
+  assert.match(await evaluate('document.querySelector(".sms-transfer").innerText'), new RegExp(fixtures.units[0].name));
+  await evaluate('document.querySelector("[data-list=available] input").click()'); await evaluate('document.querySelector("[data-move]").click()');
+  await wait('document.querySelectorAll("[data-list=selected] .sms-transfer-row").length===1');
+  await evaluate('document.querySelector("[data-list=selected] input").click()'); await evaluate('document.querySelector("[data-remove]").click()');
+  await wait(`document.querySelectorAll('[data-list=available] .sms-transfer-row').length===${fixtures.units.length}`);
+  await shot("desktop-recipients");
+  await evaluate('document.querySelectorAll(".sms-channel-tabs button")[1].click()'); await wait('document.querySelector(".sms-channel-notice")');
+  await evaluate('document.querySelector(".sms-manual-numbers summary").click()'); await field('#sms-manual-numbers', '+1 202-555-0101'); await field('#sms-message', 'Local preview test only');
+  await evaluate('document.querySelector(".sms-message-preview summary").click()');
+  assert.match(await evaluate('document.querySelector(".sms-preview-content").innerText'), /1 recipient.*23 characters/s);
+  await evaluate('document.querySelector(".sms-compose-footer").scrollIntoView({block:"end"})'); await shot("desktop-message");
+  await evaluate('document.querySelector(".sms-compose-footer button").click()'); await wait('document.querySelector(".sms-compose-notice")?.innerText.includes("No messages were sent")');
+  await evaluate('document.querySelector("#sms-section-history").click()'); await wait('document.querySelector("#sms-panel-history")');
+  assert.equal(await evaluate('document.querySelectorAll("#sms-panel-history [role=combobox]").length'), 4);
+  await evaluate('document.querySelector(`[aria-label="Filter by channel"]`).focus(); document.querySelector(`[aria-label="Filter by channel"]`).click()'); await wait('document.querySelector(".sms-select-popup")');
+  await evaluate('document.querySelector(".sms-history-controls").scrollIntoView({block:"center"})'); await shot('channel-dropdown');
+  await key('ArrowDown'); await key('Enter');
+  assert.equal(await evaluate('document.querySelector(`[aria-label="Filter by channel"] .sms-select-value`).innerText'), 'SMS');
+  await evaluate('document.querySelector(".sms-history-actions button").click()');
+  assert.ok(await evaluate('[...document.querySelectorAll(".sms-history-table tbody tr")].every(row=>row.children[5].innerText==="SMS")'));
+  await pick('Filter by source', 'unit'); await evaluate('document.querySelector(".sms-history-actions button").click()');
+  assert.ok(await evaluate('[...document.querySelectorAll(".sms-history-table tbody tr")].every(row=>row.children[6].innerText==="unit")'));
+  await pick('Filter by channel', 'all'); await pick('Filter by source', 'all'); await evaluate('document.querySelector(".sms-history-actions button").click()');
+  await evaluate('document.querySelector(`[aria-label="Filter by source"]`).click()'); await key('Escape');
+  assert.equal(await evaluate('document.querySelector(`[aria-label="Filter by source"]`).getAttribute("aria-expanded")'), 'false');
+  await evaluate('document.querySelector(`[aria-label="Filter by status"]`).click()'); await wait('document.querySelector(".sms-select-popup")');
+  await evaluate('document.body.dispatchEvent(new PointerEvent("pointerdown",{bubbles:true}))'); await wait('!document.querySelector(".sms-select-popup")');
+  await pick('Filter by status', 'simulated');
+  assert.match(await evaluate('document.querySelector("#sms-panel-history tbody").innerText'), /12025550101.*Local simulation · not sent/s);
+  await evaluate('document.querySelector("#sms-section-contacts").click()'); await wait('document.querySelector("#sms-panel-contacts")');
+  assert.equal(await evaluate('document.querySelectorAll(".sms-contacts-table tbody tr").length'), fixtures.contacts.length);
+  await shot("contacts");
+  await field('.sms-contact-form input', 'Browser Test Contact'); await field('.sms-contact-form input[type=tel]', '+1 202-555-0190');
+  await evaluate('document.querySelector(".sms-contact-form button").click()'); await wait('document.querySelector(".sms-contacts-table").innerText.includes("Browser Test Contact")');
+  await field('.sms-contact-tools input', 'Browser Test');
+  assert.equal(await evaluate('document.querySelectorAll(".sms-contacts-table tbody tr").length'), 1);
+  await evaluate('document.querySelector(".sms-contacts-table tbody input").click()');
+  await evaluate('document.querySelector(".sms-contact-tools button").click()'); await wait('document.querySelector(".sms-contact-picker input:checked")');
+  await evaluate('document.querySelector(".sms-compose-footer button").click()'); await wait('document.querySelector(".sms-compose-notice")?.innerText.includes("2 recipients")');
+  await evaluate('document.querySelectorAll(".sms-recipient-source button")[0].click()');
+  assert.equal(await evaluate('document.querySelector("#sms-message").value'), "Local preview test only");
+  await evaluate('document.querySelector("#sms-section-quota").click()'); await wait('document.querySelector("#sms-panel-quota")');
+  assert.equal(await evaluate('document.querySelectorAll(".sms-usage-stats dd")[1].innerText'), String(initialUsage + 3));
+  assert.equal(await evaluate('document.querySelector(".sms-quota-settings input").value'), String(fixtures.quota.totalContracted));
+  await field('.sms-quota-settings input', '2500'); await field('.sms-quota-settings label:nth-of-type(2) input', '20');
+  await evaluate('document.querySelector(".sms-quota-settings button").click()'); await wait('document.querySelector(".sms-quota-settings [role=status]")?.innerText.includes("saved")');
+  await evaluate('document.querySelector("#sms-panel-quota").scrollIntoView({block:"start"})'); await shot("quota");
+  await browser.send("Page.reload", {}, sid); await wait('document.querySelector("#sms-section-contacts")');
+  await evaluate('document.querySelector("#sms-section-contacts").click()'); await wait('document.querySelector(".sms-contacts-table")?.innerText.includes("Browser Test Contact")');
+  await evaluate('document.querySelector("#sms-section-quota").click()'); await wait('document.querySelector(".sms-quota-settings input")?.value==="2500"');
+  assert.equal(await evaluate('document.querySelector(".sms-quota-settings label:nth-of-type(2) input").value'), "20");
+  await evaluate('document.querySelector("#sms-section-history").click()'); await wait('document.querySelector("#sms-panel-history")');
+  await pick('Filter by status', 'simulated');
+  assert.equal(await evaluate('document.querySelectorAll(".sms-history-table tbody tr").length'), initialSimulations + 3);
+  await evaluate('document.querySelector("#sms-panel-history").scrollIntoView({block:"start"})'); await shot("history");
+  await evaluate('document.querySelector(".sms-history-exports > button").click()');
+  for (let i = 0; i < 120 && !(await readdir(out)).includes("observer-message-history.xlsx"); i++) await new Promise(resolve => setTimeout(resolve, 250));
+  assert.equal(await evaluate('document.querySelector("#sms-panel-history [role=alert]")?.innerText??""'), "", "Excel export error");
+  assert.ok((await readdir(out)).includes("observer-message-history.xlsx"), JSON.stringify(downloads));
+  const { default: JSZip } = await import("jszip"); const xlsx = await JSZip.loadAsync(await readFile(path.join(out, "observer-message-history.xlsx")));
+  assert.ok(xlsx.file("xl/media/observer-letterhead-header.png")); assert.ok(xlsx.file("xl/media/observer-letterhead-footer.png"));
+  await wait('!document.querySelector(".sms-history-exports > button").disabled');
+  await pick('Export language', 'ar');
+  await evaluate('document.querySelectorAll(".sms-history-exports > button")[2].click()');
+  for (let i = 0; i < 120 && !(await readdir(out)).includes("observer-message-history.pdf"); i++) await new Promise(resolve => setTimeout(resolve, 250));
+  assert.equal((await readFile(path.join(out, "observer-message-history.pdf"))).subarray(0, 4).toString(), "%PDF");
+  assert.equal(await evaluate('document.querySelector(".sms-history-exports")?.innerText.includes("View PDF")'), true);
+  await evaluate('document.querySelector("#sms-section-send").click()');
+  await browser.send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true }, sid);
+  await wait('document.querySelectorAll(".sms-transfer-pane")[1].getBoundingClientRect().top>document.querySelectorAll(".sms-transfer-pane")[0].getBoundingClientRect().bottom');
+  assert.ok(await evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'));
+  await evaluate('window.scrollTo(0,0)'); await shot("mobile");
+  await evaluate('document.querySelector("#sms-section-history").click()'); await wait('document.querySelector("#sms-panel-history")');
+  await evaluate('document.querySelector(`[aria-label="Filter by status"]`).scrollIntoView({block:"center"})');
+  await evaluate('document.querySelector(`[aria-label="Filter by status"]`).click()'); await wait('document.querySelector(".sms-select-popup")');
+  assert.ok(await evaluate('(()=>{const r=document.querySelector(".sms-select-popup").getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight;})()'));
+  await shot('mobile-dropdown'); await key('End'); await key('Enter');
+  assert.ok(await evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'));
+  assert.deepEqual(mutations, []); assert.deepEqual(exceptions, []);
+  console.log(`PASS: Proportional logo and 3D SMS header; four custom dropdowns, keyboard selection/Escape, outside dismissal, mobile placement, filtering and Arabic export. JSON data, unit transfer, contacts, quota, and letterhead XLSX/PDF work; no messaging-service mutations.`);
+} catch (error) {
+  await shot('failure').catch(() => {});
+  await writeFile(path.join(out, 'failure.json'), JSON.stringify({ error: String(error), exceptions, failures, url: await evaluate('location.href').catch(() => ''), resources: await evaluate('performance.getEntriesByType("resource").map(r=>({url:r.name,status:r.responseStatus}))').catch(() => []) }, null, 2));
+  throw error;
+} finally {
+  if (sid) { await browser.send("Fetch.disable", {}, sid).catch(() => {}); await evaluate("fetch('/api/development/session',{method:'DELETE'})").catch(() => {}); }
+  await browser.close();
+}

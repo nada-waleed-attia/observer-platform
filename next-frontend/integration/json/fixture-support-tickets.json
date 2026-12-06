@@ -1,0 +1,88 @@
+{
+  "dataClassification": "synthetic",
+  "eligibleOfflineUnitIds": ["SYN-UNIT-001", "SYN-UNIT-002"],
+  "tickets": [
+    {
+      "id": "SYN-TICKET-001",
+      "ticketNumber": "SYN-TICKET-001",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "unitIds": ["SYN-UNIT-001"],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "new",
+      "priority": "high",
+      "description": "Synthetic sample: a tracking unit stopped reporting.",
+      "activity": [
+        { "id": "SYN-TICKET-001-ACT-001", "occurredAt": "2026-11-15T09:00:00.000Z", "status": "new", "message": "Synthetic ticket received.", "customerVisible": true }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-002",
+      "ticketNumber": "SYN-TICKET-002",
+      "createdAt": "2026-11-13T13:15:00.000Z",
+      "unitIds": ["SYN-UNIT-002"],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "working",
+      "priority": "medium",
+      "description": "Synthetic sample: review a device power connection.",
+      "activity": [
+        { "id": "SYN-TICKET-002-ACT-001", "occurredAt": "2026-11-13T13:15:00.000Z", "status": "new", "message": "Synthetic ticket received.", "customerVisible": true },
+        { "id": "SYN-TICKET-002-ACT-002", "occurredAt": "2026-11-14T08:30:00.000Z", "status": "working", "message": "Synthetic ticket is being reviewed.", "customerVisible": true }
+      ],
+      "ownerId": "SYN-TECH-001"
+    },
+    {
+      "id": "SYN-TICKET-003",
+      "ticketNumber": "SYN-TICKET-003",
+      "createdAt": "2026-11-17T07:00:00.000Z",
+      "unitIds": ["SYN-UNIT-004", "SYN-UNIT-005", "SYN-UNIT-006", "SYN-UNIT-007", "SYN-UNIT-008", "SYN-UNIT-009", "SYN-UNIT-010", "SYN-UNIT-011", "SYN-UNIT-012", "SYN-UNIT-013"],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "onsite_request",
+      "priority": "high",
+      "description": "Synthetic sample: review completed repairs one unit at a time.",
+      "activity": [],
+      "onsite": {
+        "technician": { "id": "SYN-TECH-001", "displayName": "Synthetic Technician One" },
+        "visitAt": "2026-11-20T08:30:00.000Z",
+        "locationLabel": "Synthetic service location A"
+      },
+      "ownerId": "SYN-TECH-001"
+    },
+    {
+      "id": "SYN-TICKET-004",
+      "ticketNumber": "SYN-TICKET-004",
+      "createdAt": "2026-11-17T07:30:00.000Z",
+      "unitIds": ["SYN-UNIT-014", "SYN-UNIT-015"],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "onsite_request",
+      "priority": "medium",
+      "description": "Synthetic sample: technician visit awaiting unit completion and review.",
+      "activity": [
+        { "id": "SYN-TICKET-004-ACT-001", "occurredAt": "2026-11-17T07:30:00.000Z", "status": "new", "message": "Synthetic ticket received.", "customerVisible": true },
+        { "id": "SYN-TICKET-004-ACT-002", "occurredAt": "2026-11-17T09:15:00.000Z", "status": "onsite_request", "message": "Synthetic onsite visit requested.", "customerVisible": true }
+      ],
+      "onsite": {
+        "technician": { "id": "SYN-TECH-002", "displayName": "Synthetic Technician Two" },
+        "visitAt": "2026-11-21T10:00:00.000Z",
+        "locationLabel": "Synthetic service location B"
+      },
+      "ownerId": "SYN-TECH-001"
+    },
+    {
+      "id": "SYN-TICKET-005",
+      "ticketNumber": "SYN-TICKET-005",
+      "createdAt": "2026-11-16T10:00:00.000Z",
+      "unitIds": ["SYN-UNIT-003"],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "resolved",
+      "priority": "low",
+      "description": "Synthetic sample: device reporting was restored after a connection check.",
+      "activity": [
+        { "id": "SYN-TICKET-005-ACT-001", "occurredAt": "2026-11-16T10:00:00.000Z", "status": "new", "message": "Synthetic ticket received.", "customerVisible": true },
+        { "id": "SYN-TICKET-005-ACT-002", "occurredAt": "2026-11-16T13:30:00.000Z", "status": "working", "message": "Synthetic connection review started.", "customerVisible": true },
+        { "id": "SYN-TICKET-005-ACT-003", "occurredAt": "2026-11-16T16:00:00.000Z", "status": "resolved", "message": "Synthetic connection issue resolved.", "customerVisible": true }
+      ],
+      "ownerId": "SYN-TECH-002"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "dataClassification": "synthetic-development-test-only",
+  "scopeEmail": "admin@gmail.com",
+  "ticket": {
+    "id": "SYN-TICKET-900",
+    "ticketNumber": "SYN-TICKET-900",
+    "createdAt": "2026-11-23T08:00:00.000Z",
+    "unitIds": [
+      "SYN-UNIT-TS-TEST-001"
+    ],
+    "accountId": "SYN-ACCOUNT-TS-TEST-ADMIN",
+    "status": "onsite_request",
+    "priority": "medium",
+    "title": "Development test: offline unit workflow",
+    "description": "Development-only end-to-end Technical Support workflow test.",
+    "activity": [
+      {
+        "id": "SYN-TICKET-900-ACT-001",
+        "occurredAt": "2026-11-23T08:00:00.000Z",
+        "status": "new",
+        "message": "Synthetic Development test ticket created.",
+        "customerVisible": false
+      },
+      {
+        "id": "SYN-TICKET-900-ACT-002",
+        "occurredAt": "2026-11-23T15:28:33.037Z",
+        "status": "working",
+        "message": "Development Admin took ownership of the isolated test ticket.",
+        "customerVisible": false
+      },
+      {
+        "id": "SYN-TICKET-900-ACT-003",
+        "occurredAt": "2026-11-23T15:28:36.983Z",
+        "status": "working",
+        "message": "Demo/Test check attempt recorded for Development Unit Alpha; no command was sent.",
+        "customerVisible": false
+      },
+      {
+        "id": "SYN-TICKET-900-ACT-004",
+        "occurredAt": "2026-11-23T15:28:37.009Z",
+        "status": "working",
+        "message": "Demo/Test refresh kept Development Unit Alpha offline.",
+        "customerVisible": false
+      },
+      {
+        "id": "SYN-TICKET-900-ACT-005",
+        "occurredAt": "2026-11-23T15:28:57.378Z",
+        "status": "working",
+        "message": "Actual customer response recorded by Development Test Admin.",
+        "customerVisible": false
+      },
+      {
+        "id": "SYN-TICKET-900-ACT-006",
+        "occurredAt": "2026-11-23T15:29:29.499Z",
+        "status": "onsite_request",
+        "message": "Demo/Test technician request saved for Omar Nabil (Test Technician); no notification was sent.",
+        "customerVisible": false
+      }
+    ],
+    "ownerId": "SYN-USER-ADMIN-NADA",
+    "unitWorkflow": [
+      {
+        "unitId": "SYN-UNIT-TS-TEST-001",
+        "checkMessageAttemptedAt": "2026-11-23T15:28:36.983Z",
+        "checkMessageStatus": "pending_integration",
+        "refreshedAt": "2026-11-23T15:28:37.009Z",
+        "refreshResult": "offline",
+        "customerResponse": "problem",
+        "customerRespondedAt": "2026-11-23T15:28:57.378Z",
+        "customerContactedAt": "2026-11-23T10:00:00.000Z",
+        "customerContactMethod": "whatsapp",
+        "customerContactDetail": "01099429239",
+        "customerContactNote": "ufg",
+        "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+        "customerResponseRecorderName": "Development Test Admin",
+        "technicianRequest": {
+          "technicianId": "SYN-TS-TEST-TECH-001",
+          "technicianName": "Omar Nabil (Test Technician)",
+          "visitAt": "2026-11-17T18:32:00.000Z",
+          "problemDescription": "Affected unit: Development Unit Alpha (DEV-ALPHA-001)\nkjk",
+          "status": "development_saved",
+          "recordedAt": "2026-11-23T15:29:29.499Z"
+        }
+      }
+    ],
+    "ownerName": "Development Test Admin"
+  }
+}

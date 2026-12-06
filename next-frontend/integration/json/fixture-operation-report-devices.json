@@ -1,0 +1,8 @@
+{
+  "dataClassification": "synthetic",
+  "devices": [
+    { "id": "SYN-OP-DEVICE-001", "identifier": "DEV-OP-IMEI-100001", "label": "Development replacement device 1" },
+    { "id": "SYN-OP-DEVICE-002", "identifier": "DEV-OP-IMEI-100002", "label": "Development replacement device 2" },
+    { "id": "SYN-OP-DEVICE-003", "identifier": "DEV-OP-IMEI-100003", "label": "Development replacement device 3" }
+  ]
+}

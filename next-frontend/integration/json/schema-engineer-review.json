@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-synthetic-engineer-review",
+  "title": "Synthetic per-unit engineer review fixture",
+  "type": "object",
+  "required": ["dataClassification", "visits"],
+  "properties": {
+    "dataClassification": { "const": "synthetic" },
+    "visits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "ticketId", "technicianId", "visitDate", "visitTime", "locationLabel", "units"],
+        "properties": {
+          "id": { "type": "string" },
+          "ticketId": { "type": "string" },
+          "technicianId": { "type": "string" },
+          "visitDate": { "type": "string", "format": "date" },
+          "visitTime": { "type": "string" },
+          "locationLabel": { "type": "string" },
+          "mapUrl": { "type": "string", "format": "uri" },
+          "units": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["unitId", "status", "reviewHistory"],
+              "properties": {
+                "unitId": { "type": "string" },
+                "status": { "enum": ["Waiting for Technician", "Completed by Technician", "Pending Review", "Approved", "Needs Rework"] },
+                "technicianCompletedAt": { "type": "string", "format": "date-time" },
+                "photoUrl": { "type": "string" },
+                "repairNotes": { "type": "string" },
+                "reviewHistory": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["decision", "decidedAt"],
+                    "properties": {
+                      "decision": { "enum": ["Approved", "Needs Rework"] },
+                      "reviewerId": { "type": ["string", "null"] },
+                      "reviewerName": { "type": ["string", "null"] },
+                      "decidedAt": { "type": "string", "format": "date-time" },
+                      "reason": { "type": "string" }
+                    }
+                  }
+                },
+                "allOf": [
+                  {
+                    "if": { "properties": { "status": { "enum": ["Completed by Technician", "Pending Review", "Approved", "Needs Rework"] } }, "required": ["status"] },
+                    "then": { "required": ["technicianCompletedAt", "photoUrl", "repairNotes"] }
+                  },
+                  {
+                    "if": { "properties": { "status": { "const": "Approved" } }, "required": ["status"] },
+                    "then": { "properties": { "reviewHistory": { "contains": { "properties": { "decision": { "const": "Approved" } }, "required": ["decision"] } } } }
+                  },
+                  {
+                    "if": { "properties": { "status": { "const": "Needs Rework" } }, "required": ["status"] },
+                    "then": { "properties": { "reviewHistory": { "contains": { "properties": { "decision": { "const": "Needs Rework" }, "reason": { "type": "string", "minLength": 5 } }, "required": ["decision", "reason"] } } } }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

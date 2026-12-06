@@ -1,0 +1,138 @@
+{
+  "dataClassification": "synthetic",
+  "integrationAvailable": false,
+  "units": [
+    {
+      "id": "SYN-UNIT-001",
+      "name": "SYN-UNIT-001",
+      "accountId": "SYN-ACCOUNT-001",
+      "accountGroup": "Synthetic Logistics Account",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550120",
+      "serialNumber": "SYN-DEVICE-001",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-002",
+      "name": "SYN-UNIT-002",
+      "accountId": "SYN-ACCOUNT-001",
+      "accountGroup": "Synthetic Logistics Account",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550121",
+      "serialNumber": "SYN-DEVICE-002",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-003",
+      "name": "SYN-UNIT-003",
+      "accountId": "SYN-ACCOUNT-001",
+      "accountGroup": "Synthetic Logistics Account",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550122",
+      "serialNumber": "SYN-DEVICE-003",
+      "status": "Online",
+      "isOffline": false
+    },
+    {
+      "id": "SYN-UNIT-016",
+      "name": "SYN-UNIT-016",
+      "accountId": "SYN-ACCOUNT-001",
+      "accountGroup": "Synthetic Logistics Account",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550123",
+      "serialNumber": "SYN-DEVICE-016",
+      "status": "Online",
+      "isOffline": false
+    },
+    {
+      "id": "SYN-UNIT-035",
+      "name": "Nada Offline Unit 1",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550124",
+      "serialNumber": "NADA-DEVICE-001",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-036",
+      "name": "Nada Offline Unit 2",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550125",
+      "serialNumber": "NADA-DEVICE-002",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-037",
+      "name": "Nada Offline Unit 3",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550126",
+      "serialNumber": "NADA-DEVICE-003",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-038",
+      "name": "Nada Offline Unit 4",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550127",
+      "serialNumber": "NADA-DEVICE-004",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-039",
+      "name": "Nada Offline Unit 5",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550128",
+      "serialNumber": "NADA-DEVICE-005",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-040",
+      "name": "Nada Offline Unit 6",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550129",
+      "serialNumber": "NADA-DEVICE-006",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-041",
+      "name": "Nada Offline Unit 7",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550130",
+      "serialNumber": "NADA-DEVICE-007",
+      "status": "Offline",
+      "isOffline": true
+    },
+    {
+      "id": "SYN-UNIT-042",
+      "name": "Nada Offline Unit 8",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountGroup": "Nada Test Customer",
+      "deviceType": "GPS",
+      "mobileNumber": "12025550131",
+      "serialNumber": "NADA-DEVICE-008",
+      "status": "Offline",
+      "isOffline": true
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "dataClassification": "synthetic",
+  "messages": [
+    {
+      "id": "SYN-MSG-001",
+      "createdAt": "2026-12-02T07:30:00.000Z",
+      "recipient": "+1 202-555-0120",
+      "unitId": "SYN-UNIT-001",
+      "channel": "sms",
+      "source": "unit",
+      "status": "simulated",
+      "message": "Synthetic test: remote communication check."
+    },
+    {
+      "id": "SYN-MSG-002",
+      "createdAt": "2026-12-02T07:10:00.000Z",
+      "recipient": "+1 202-555-0121",
+      "unitId": "SYN-UNIT-002",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "simulated",
+      "message": "Synthetic test: maintenance visit confirmed."
+    },
+    {
+      "id": "SYN-MSG-003",
+      "createdAt": "2026-12-02T06:30:00.000Z",
+      "recipient": "+1 202-555-0122",
+      "unitId": "SYN-UNIT-003",
+      "channel": "sms",
+      "source": "manual",
+      "status": "failed",
+      "message": "Synthetic test: customer follow-up reminder."
+    },
+    {
+      "id": "SYN-MSG-004",
+      "createdAt": "2026-12-02T06:10:00.000Z",
+      "recipient": "+1 202-555-0123",
+      "unitId": "SYN-UNIT-016",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: battery inspection requested."
+    },
+    {
+      "id": "SYN-MSG-005",
+      "createdAt": "2026-12-02T05:30:00.000Z",
+      "recipient": "+1 202-555-0124",
+      "unitId": "SYN-UNIT-035",
+      "channel": "sms",
+      "source": "unit",
+      "status": "sent",
+      "message": "Synthetic test: unit recovered after refresh."
+    },
+    {
+      "id": "SYN-MSG-006",
+      "createdAt": "2026-12-02T05:10:00.000Z",
+      "recipient": "+1 202-555-0125",
+      "unitId": "SYN-UNIT-036",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "simulated",
+      "message": "Synthetic test: technician appointment update."
+    },
+    {
+      "id": "SYN-MSG-007",
+      "createdAt": "2026-12-02T04:30:00.000Z",
+      "recipient": "+1 202-555-0126",
+      "unitId": "SYN-UNIT-037",
+      "channel": "sms",
+      "source": "manual",
+      "status": "pending",
+      "message": "Synthetic test: installation review completed."
+    },
+    {
+      "id": "SYN-MSG-008",
+      "createdAt": "2026-12-02T04:10:00.000Z",
+      "recipient": "+1 202-555-0127",
+      "unitId": "SYN-UNIT-038",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: remote communication check."
+    },
+    {
+      "id": "SYN-MSG-009",
+      "createdAt": "2026-12-01T07:30:00.000Z",
+      "recipient": "+1 202-555-0128",
+      "unitId": "SYN-UNIT-039",
+      "channel": "sms",
+      "source": "unit",
+      "status": "simulated",
+      "message": "Synthetic test: maintenance visit confirmed."
+    },
+    {
+      "id": "SYN-MSG-010",
+      "createdAt": "2026-12-01T07:10:00.000Z",
+      "recipient": "+1 202-555-0129",
+      "unitId": "SYN-UNIT-040",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "failed",
+      "message": "Synthetic test: customer follow-up reminder."
+    },
+    {
+      "id": "SYN-MSG-011",
+      "createdAt": "2026-12-01T06:30:00.000Z",
+      "recipient": "+1 202-555-0130",
+      "unitId": "SYN-UNIT-041",
+      "channel": "sms",
+      "source": "manual",
+      "status": "simulated",
+      "message": "Synthetic test: battery inspection requested."
+    },
+    {
+      "id": "SYN-MSG-012",
+      "createdAt": "2026-12-01T06:10:00.000Z",
+      "recipient": "+1 202-555-0131",
+      "unitId": "SYN-UNIT-042",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: unit recovered after refresh."
+    },
+    {
+      "id": "SYN-MSG-013",
+      "createdAt": "2026-12-01T05:30:00.000Z",
+      "recipient": "+1 202-555-0120",
+      "unitId": "SYN-UNIT-001",
+      "channel": "sms",
+      "source": "unit",
+      "status": "simulated",
+      "message": "Synthetic test: technician appointment update."
+    },
+    {
+      "id": "SYN-MSG-014",
+      "createdAt": "2026-12-01T05:10:00.000Z",
+      "recipient": "+1 202-555-0121",
+      "unitId": "SYN-UNIT-002",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "sent",
+      "message": "Synthetic test: installation review completed."
+    },
+    {
+      "id": "SYN-MSG-015",
+      "createdAt": "2026-12-01T04:30:00.000Z",
+      "recipient": "+1 202-555-0122",
+      "unitId": "SYN-UNIT-003",
+      "channel": "sms",
+      "source": "manual",
+      "status": "pending",
+      "message": "Synthetic test: remote communication check."
+    },
+    {
+      "id": "SYN-MSG-016",
+      "createdAt": "2026-12-01T04:10:00.000Z",
+      "recipient": "+1 202-555-0123",
+      "unitId": "SYN-UNIT-016",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: maintenance visit confirmed."
+    },
+    {
+      "id": "SYN-MSG-017",
+      "createdAt": "2026-11-28T07:30:00.000Z",
+      "recipient": "+1 202-555-0124",
+      "unitId": "SYN-UNIT-035",
+      "channel": "sms",
+      "source": "unit",
+      "status": "simulated",
+      "message": "Synthetic test: customer follow-up reminder."
+    },
+    {
+      "id": "SYN-MSG-018",
+      "createdAt": "2026-11-28T07:10:00.000Z",
+      "recipient": "+1 202-555-0125",
+      "unitId": "SYN-UNIT-036",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "failed",
+      "message": "Synthetic test: battery inspection requested."
+    },
+    {
+      "id": "SYN-MSG-019",
+      "createdAt": "2026-11-28T06:30:00.000Z",
+      "recipient": "+1 202-555-0126",
+      "unitId": "SYN-UNIT-037",
+      "channel": "sms",
+      "source": "manual",
+      "status": "simulated",
+      "message": "Synthetic test: unit recovered after refresh."
+    },
+    {
+      "id": "SYN-MSG-020",
+      "createdAt": "2026-11-28T06:10:00.000Z",
+      "recipient": "+1 202-555-0127",
+      "unitId": "SYN-UNIT-038",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: technician appointment update."
+    },
+    {
+      "id": "SYN-MSG-021",
+      "createdAt": "2026-11-28T05:30:00.000Z",
+      "recipient": "+1 202-555-0128",
+      "unitId": "SYN-UNIT-039",
+      "channel": "sms",
+      "source": "unit",
+      "status": "simulated",
+      "message": "Synthetic test: installation review completed."
+    },
+    {
+      "id": "SYN-MSG-022",
+      "createdAt": "2026-11-28T05:10:00.000Z",
+      "recipient": "+1 202-555-0129",
+      "unitId": "SYN-UNIT-040",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "simulated",
+      "message": "Synthetic test: remote communication check."
+    },
+    {
+      "id": "SYN-MSG-023",
+      "createdAt": "2026-11-25T04:30:00.000Z",
+      "recipient": "+1 202-555-0130",
+      "unitId": "SYN-UNIT-041",
+      "channel": "sms",
+      "source": "manual",
+      "status": "failed",
+      "message": "Synthetic test: maintenance visit confirmed."
+    },
+    {
+      "id": "SYN-MSG-024",
+      "createdAt": "2026-11-25T04:10:00.000Z",
+      "recipient": "+1 202-555-0131",
+      "unitId": "SYN-UNIT-042",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: customer follow-up reminder."
+    },
+    {
+      "id": "SYN-MSG-025",
+      "createdAt": "2026-11-25T07:30:00.000Z",
+      "recipient": "+1 202-555-0120",
+      "unitId": "SYN-UNIT-001",
+      "channel": "sms",
+      "source": "unit",
+      "status": "simulated",
+      "message": "Synthetic test: battery inspection requested."
+    },
+    {
+      "id": "SYN-MSG-026",
+      "createdAt": "2026-11-25T07:10:00.000Z",
+      "recipient": "+1 202-555-0121",
+      "unitId": "SYN-UNIT-002",
+      "channel": "whatsapp",
+      "source": "saved_group",
+      "status": "simulated",
+      "message": "Synthetic test: unit recovered after refresh."
+    },
+    {
+      "id": "SYN-MSG-027",
+      "createdAt": "2026-11-25T06:30:00.000Z",
+      "recipient": "+1 202-555-0122",
+      "unitId": "SYN-UNIT-003",
+      "channel": "sms",
+      "source": "manual",
+      "status": "simulated",
+      "message": "Synthetic test: technician appointment update."
+    },
+    {
+      "id": "SYN-MSG-028",
+      "createdAt": "2026-11-25T06:10:00.000Z",
+      "recipient": "+1 202-555-0123",
+      "unitId": "SYN-UNIT-016",
+      "channel": "whatsapp",
+      "source": "alert",
+      "status": "simulated",
+      "message": "Synthetic test: installation review completed."
+    }
+  ]
+}

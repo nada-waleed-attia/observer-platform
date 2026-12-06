@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-operations-proposal",
+  "title": "Maintenance and installation data shape (proposed, not a Backend contract)",
+  "type": "object",
+  "required": ["dataClassification"],
+  "properties": {
+    "dataClassification": { "const": "synthetic" },
+    "requests": { "type": "array", "items": { "type": "object", "required": ["_id", "title", "status", "vehicles"] } },
+    "companies": { "type": "array", "items": { "type": "object", "required": ["_id", "name"] } },
+    "reports": { "type": "array", "items": { "type": "object", "required": ["_id", "items"] } },
+    "units": { "type": "array", "items": { "type": "object" } }
+  },
+  "additionalProperties": true
+}

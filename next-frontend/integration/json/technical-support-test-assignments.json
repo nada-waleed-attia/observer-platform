@@ -1,0 +1,19 @@
+{
+  "dataClassification": "synthetic-development-test-only",
+  "scopeEmail": "admin@gmail.com",
+  "assignments": [
+    {
+      "id": "SYN-TS-ASSIGN-facaaf25-da90-4d6b-83c9-d5b677a3ad11",
+      "ticketId": "SYN-TICKET-900",
+      "unitId": "SYN-UNIT-TS-TEST-001",
+      "technicianId": "SYN-TS-TEST-TECH-001",
+      "technicianName": "Omar Nabil (Test Technician)",
+      "visitAt": "2026-11-17T18:32:00.000Z",
+      "problemDescription": "Affected unit: Development Unit Alpha (DEV-ALPHA-001)\nkjk",
+      "recordedAt": "2026-11-23T15:29:29.499Z",
+      "recordedById": "SYN-USER-ADMIN-NADA",
+      "recordedByName": "Development Test Admin",
+      "status": "development_saved"
+    }
+  ]
+}

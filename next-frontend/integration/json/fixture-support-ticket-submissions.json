@@ -1,0 +1,3704 @@
+{
+  "dataClassification": "synthetic",
+  "tickets": [
+    {
+      "id": "SYN-TICKET-006",
+      "ticketNumber": "SYN-TICKET-006",
+      "createdAt": "2026-11-19T12:36:33.777Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-002",
+        "SYN-UNIT-022"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "working",
+      "priority": "medium",
+      "title": "nada",
+      "description": "nada",
+      "activity": [
+        {
+          "id": "SYN-TICKET-006-ACT-001",
+          "occurredAt": "2026-11-19T12:36:33.777Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-006-ACT-002",
+          "occurredAt": "2026-11-19T13:31:20.013Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-TECH-001",
+          "actorName": "Synthetic Technician One"
+        }
+      ],
+      "ownerId": "SYN-TECH-001"
+    },
+    {
+      "id": "SYN-TICKET-007",
+      "ticketNumber": "SYN-TICKET-007",
+      "createdAt": "2026-11-19T13:53:37.993Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-002",
+        "SYN-UNIT-018"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "working",
+      "priority": "medium",
+      "title": "iujioh",
+      "description": "iujioh",
+      "activity": [
+        {
+          "id": "SYN-TICKET-007-ACT-001",
+          "occurredAt": "2026-11-19T13:53:37.993Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-007-ACT-002",
+          "occurredAt": "2026-11-19T13:57:53.664Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-TECH-001",
+          "actorName": "Synthetic Technician One"
+        }
+      ],
+      "ownerId": "SYN-TECH-001"
+    },
+    {
+      "id": "SYN-TICKET-008",
+      "ticketNumber": "SYN-TICKET-008",
+      "createdAt": "2026-11-21T13:42:20.683Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-002"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "new",
+      "priority": "medium",
+      "title": "نمينبتينمس",
+      "description": "نمينبتينمس",
+      "activity": [
+        {
+          "id": "SYN-TICKET-008-ACT-001",
+          "occurredAt": "2026-11-21T13:42:20.683Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-009",
+      "ticketNumber": "SYN-TICKET-009",
+      "createdAt": "2026-11-21T14:00:03.223Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-021"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "working",
+      "priority": "medium",
+      "title": "للاةر",
+      "description": "للاةر",
+      "activity": [
+        {
+          "id": "SYN-TICKET-009-ACT-001",
+          "occurredAt": "2026-11-21T14:00:03.223Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-009-ACT-002",
+          "occurredAt": "2026-11-22T12:53:58.563Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN",
+          "actorName": "Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-009-ACT-003",
+          "occurredAt": "2026-11-22T12:54:06.374Z",
+          "status": "working",
+          "message": "Unit SYN-UNIT-001: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN",
+      "ownerName": "Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-001",
+          "checkMessageAttemptedAt": "2026-11-22T12:54:06.374Z",
+          "checkMessageStatus": "pending_integration"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-010",
+      "ticketNumber": "SYN-TICKET-010",
+      "createdAt": "2026-11-21T14:06:59.592Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-021"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "new",
+      "priority": "medium",
+      "title": "ينملالت",
+      "description": "ينملالت",
+      "activity": [
+        {
+          "id": "SYN-TICKET-010-ACT-001",
+          "occurredAt": "2026-11-21T14:06:59.592Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-011",
+      "ticketNumber": "SYN-TICKET-011",
+      "createdAt": "2026-11-21T14:26:40.741Z",
+      "unitIds": [
+        "SYN-UNIT-001"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "new",
+      "priority": "medium",
+      "title": "Local notification flow verification",
+      "description": "Local notification flow verification",
+      "activity": [
+        {
+          "id": "SYN-TICKET-011-ACT-001",
+          "occurredAt": "2026-11-21T14:26:40.741Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-012",
+      "ticketNumber": "SYN-TICKET-012",
+      "createdAt": "2026-11-21T14:33:57.912Z",
+      "unitIds": [
+        "SYN-UNIT-021",
+        "SYN-UNIT-022"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "new",
+      "priority": "medium",
+      "title": "زثويةسو",
+      "description": "زثويةسو",
+      "activity": [
+        {
+          "id": "SYN-TICKET-012-ACT-001",
+          "occurredAt": "2026-11-21T14:33:57.912Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-013",
+      "ticketNumber": "SYN-TICKET-013",
+      "createdAt": "2026-11-21T14:45:41.780Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-002",
+        "SYN-UNIT-021"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "new",
+      "priority": "medium",
+      "title": "منمن",
+      "description": "منمن",
+      "activity": [
+        {
+          "id": "SYN-TICKET-013-ACT-001",
+          "occurredAt": "2026-11-21T14:45:41.780Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-014",
+      "ticketNumber": "SYN-TICKET-014",
+      "createdAt": "2026-11-21T14:46:02.264Z",
+      "unitIds": [
+        "SYN-UNIT-001",
+        "SYN-UNIT-002",
+        "SYN-UNIT-021",
+        "SYN-UNIT-022"
+      ],
+      "accountId": "SYN-ACCOUNT-001",
+      "status": "working",
+      "priority": "medium",
+      "title": "نتاتىةنو",
+      "description": "نتاتىةنو",
+      "activity": [
+        {
+          "id": "SYN-TICKET-014-ACT-001",
+          "occurredAt": "2026-11-21T14:46:02.264Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-014-ACT-002",
+          "occurredAt": "2026-11-22T14:44:37.468Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN",
+          "actorName": "Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-014-ACT-003",
+          "occurredAt": "2026-11-22T14:44:40.876Z",
+          "status": "working",
+          "message": "Unit SYN-UNIT-001: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-014-ACT-004",
+          "occurredAt": "2026-11-22T14:44:43.215Z",
+          "status": "working",
+          "message": "Unit SYN-UNIT-002: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-014-ACT-005",
+          "occurredAt": "2026-11-22T14:44:45.674Z",
+          "status": "working",
+          "message": "Unit SYN-UNIT-021: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN",
+      "ownerName": "Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-001",
+          "checkMessageAttemptedAt": "2026-11-22T14:44:40.876Z",
+          "checkMessageStatus": "pending_integration"
+        },
+        {
+          "unitId": "SYN-UNIT-002",
+          "checkMessageAttemptedAt": "2026-11-22T14:44:43.215Z",
+          "checkMessageStatus": "pending_integration"
+        },
+        {
+          "unitId": "SYN-UNIT-021",
+          "checkMessageAttemptedAt": "2026-11-22T14:44:45.674Z",
+          "checkMessageStatus": "pending_integration"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-015",
+      "ticketNumber": "SYN-TICKET-015",
+      "createdAt": "2026-11-21T16:48:24.989Z",
+      "unitIds": [
+        "SYN-UNIT-025"
+      ],
+      "accountId": "SYN-ACCOUNT-002",
+      "status": "working",
+      "priority": "medium",
+      "title": "JKUYH",
+      "description": "JKUYH",
+      "accountName": "Synthetic Customer A",
+      "createdByUserId": "SYN-USER-CUSTOMER-A",
+      "activity": [
+        {
+          "id": "SYN-TICKET-015-ACT-001",
+          "occurredAt": "2026-11-21T16:48:24.989Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-015-ACT-002",
+          "occurredAt": "2026-11-22T14:29:30.526Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN",
+          "actorName": "Test Admin"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN",
+      "ownerName": "Test Admin"
+    },
+    {
+      "id": "SYN-TICKET-016",
+      "ticketNumber": "SYN-TICKET-016",
+      "createdAt": "2026-11-22T07:28:15.209Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-039"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "تات",
+      "description": "تات",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-016-ACT-001",
+          "occurredAt": "2026-11-22T07:28:15.209Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-002",
+          "occurredAt": "2026-11-22T12:15:53.957Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN",
+          "actorName": "Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-003",
+          "occurredAt": "2026-11-22T12:16:00.013Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-004",
+          "occurredAt": "2026-11-22T12:16:01.951Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-005",
+          "occurredAt": "2026-11-22T12:16:03.974Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-006",
+          "occurredAt": "2026-11-22T12:16:05.504Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-007",
+          "occurredAt": "2026-11-22T12:16:10.293Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-008",
+          "occurredAt": "2026-11-22T12:16:12.101Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-016-ACT-009",
+          "occurredAt": "2026-11-22T12:30:57.653Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN",
+      "ownerName": "Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-22T12:16:00.013Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-22T12:16:10.293Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline"
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-11-22T12:16:01.951Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-22T12:16:12.101Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline"
+        },
+        {
+          "unitId": "SYN-UNIT-039",
+          "checkMessageAttemptedAt": "2026-11-22T12:16:03.974Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-22T12:30:57.653Z",
+          "lastMessageTime": "2026-11-20T06:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-017",
+      "ticketNumber": "SYN-TICKET-017",
+      "createdAt": "2026-11-23T07:03:04.965Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "nadda",
+      "description": "nadda",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-017-ACT-001",
+          "occurredAt": "2026-11-23T07:03:04.965Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-002",
+          "occurredAt": "2026-11-23T07:59:02.984Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-003",
+          "occurredAt": "2026-11-23T07:59:15.278Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-004",
+          "occurredAt": "2026-11-23T07:59:17.375Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-005",
+          "occurredAt": "2026-11-23T07:59:18.895Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-006",
+          "occurredAt": "2026-11-23T08:01:15.155Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-007",
+          "occurredAt": "2026-11-23T08:01:29.737Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-008",
+          "occurredAt": "2026-11-23T08:01:34.479Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-009",
+          "occurredAt": "2026-11-23T08:02:26.246Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-010",
+          "occurredAt": "2026-11-23T08:02:53.631Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-017-ACT-011",
+          "occurredAt": "2026-11-23T08:04:34.184Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-039",
+          "checkMessageAttemptedAt": "2026-11-23T07:59:15.278Z",
+          "checkMessageStatus": "pending_integration"
+        },
+        {
+          "unitId": "SYN-UNIT-038",
+          "checkMessageAttemptedAt": "2026-11-23T07:59:17.375Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-23T08:01:29.737Z",
+          "lastMessageTime": "2026-11-20T04:00:00.000Z",
+          "refreshResult": "offline"
+        },
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-23T07:59:18.895Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-23T08:04:34.184Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-018",
+      "ticketNumber": "SYN-TICKET-018",
+      "createdAt": "2026-11-23T15:24:56.760Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "new",
+      "priority": "medium",
+      "title": "offline",
+      "description": "offline",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-018-ACT-001",
+          "occurredAt": "2026-11-23T15:24:56.760Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-019",
+      "ticketNumber": "SYN-TICKET-019",
+      "createdAt": "2026-11-23T15:27:44.981Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-041"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "offline",
+      "description": "offline",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-019-ACT-001",
+          "occurredAt": "2026-11-23T15:27:44.981Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-019-ACT-002",
+          "occurredAt": "2026-11-24T08:31:40.735Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-019-ACT-003",
+          "occurredAt": "2026-11-24T08:32:08.197Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-019-ACT-004",
+          "occurredAt": "2026-11-24T08:32:08.227Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-24T08:32:08.197Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-24T08:32:08.227Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-020",
+      "ticketNumber": "SYN-TICKET-020",
+      "createdAt": "2026-11-24T08:41:03.319Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "ojkfh",
+      "description": "ojkfh",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-020-ACT-001",
+          "occurredAt": "2026-11-24T08:41:03.319Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-020-ACT-002",
+          "occurredAt": "2026-11-24T11:19:47.197Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin"
+    },
+    {
+      "id": "SYN-TICKET-021",
+      "ticketNumber": "SYN-TICKET-021",
+      "createdAt": "2026-11-24T08:41:33.607Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-038"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "new",
+      "priority": "medium",
+      "title": ",mv,",
+      "description": ",mv,",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-021-ACT-001",
+          "occurredAt": "2026-11-24T08:41:33.607Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        }
+      ],
+      "ownerId": null
+    },
+    {
+      "id": "SYN-TICKET-022",
+      "ticketNumber": "SYN-TICKET-022",
+      "createdAt": "2026-11-25T07:59:52.038Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "onsite_request",
+      "priority": "medium",
+      "title": "offline",
+      "description": "offline",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-022-ACT-001",
+          "occurredAt": "2026-11-25T07:59:52.038Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-002",
+          "occurredAt": "2026-11-25T08:02:17.398Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-003",
+          "occurredAt": "2026-11-25T08:02:37.167Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-004",
+          "occurredAt": "2026-11-25T08:02:37.338Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-005",
+          "occurredAt": "2026-11-25T08:03:25.825Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-006",
+          "occurredAt": "2026-11-25T08:03:25.931Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-007",
+          "occurredAt": "2026-11-25T08:03:32.153Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-008",
+          "occurredAt": "2026-11-25T08:03:32.352Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-009",
+          "occurredAt": "2026-11-28T11:08:04.143Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-010",
+          "occurredAt": "2026-11-28T11:08:04.166Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-011",
+          "occurredAt": "2026-11-28T11:08:43.472Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-012",
+          "occurredAt": "2026-11-28T11:08:43.491Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-013",
+          "occurredAt": "2026-11-28T11:08:43.510Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-014",
+          "occurredAt": "2026-11-28T11:11:45.798Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-022-ACT-015",
+          "occurredAt": "2026-11-28T11:12:24.696Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 1: technician request saved in Development for Synthetic Technician Two. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-25T08:02:37.167Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-25T08:02:37.338Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-28T11:08:43.472Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "+87098",
+          "customerContactNote": "hokm;l",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-002",
+            "technicianName": "Synthetic Technician Two",
+            "visitAt": "2026-11-30T19:13:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 1 (NADA-DEVICE-001)\nl,l,,",
+            "status": "development_saved",
+            "recordedAt": "2026-11-28T11:12:24.696Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-039",
+          "checkMessageAttemptedAt": "2026-11-25T08:03:25.825Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-25T08:03:25.931Z",
+          "lastMessageTime": "2026-11-20T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-28T11:08:43.510Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "+87098",
+          "customerContactNote": "hokm;l",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-11-25T08:03:32.153Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-25T08:03:32.352Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-28T11:08:43.491Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "+87098",
+          "customerContactNote": "hokm;l",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        },
+        {
+          "unitId": "SYN-UNIT-038",
+          "checkMessageAttemptedAt": "2026-11-28T11:08:04.143Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:08:04.166Z",
+          "lastMessageTime": "2026-11-20T04:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-28T11:11:45.798Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "98098098",
+          "customerContactNote": "kmj;l,;l",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-023",
+      "ticketNumber": "SYN-TICKET-023",
+      "createdAt": "2026-11-28T11:49:00.918Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-037",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039",
+        "SYN-UNIT-040",
+        "SYN-UNIT-041",
+        "SYN-UNIT-042"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "onsite_request",
+      "priority": "medium",
+      "title": "offline units",
+      "description": "offline units",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-023-ACT-001",
+          "occurredAt": "2026-11-28T11:49:00.918Z",
+          "status": "new",
+          "message": "Synthetic support request received.",
+          "customerVisible": true
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-002",
+          "occurredAt": "2026-11-30T07:59:30.399Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-003",
+          "occurredAt": "2026-11-30T08:10:53.224Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-004",
+          "occurredAt": "2026-11-30T08:10:53.249Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-005",
+          "occurredAt": "2026-11-30T08:10:53.272Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-006",
+          "occurredAt": "2026-11-30T08:10:53.289Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-007",
+          "occurredAt": "2026-11-30T08:10:53.305Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-008",
+          "occurredAt": "2026-11-30T08:10:53.322Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-009",
+          "occurredAt": "2026-11-30T08:10:53.342Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-010",
+          "occurredAt": "2026-11-30T08:10:53.364Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-011",
+          "occurredAt": "2026-11-30T08:10:53.395Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-012",
+          "occurredAt": "2026-11-30T08:10:53.413Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-013",
+          "occurredAt": "2026-11-30T08:10:53.433Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 6: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-014",
+          "occurredAt": "2026-11-30T08:10:53.451Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 6: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-015",
+          "occurredAt": "2026-11-30T08:10:53.468Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-016",
+          "occurredAt": "2026-11-30T08:10:53.485Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-017",
+          "occurredAt": "2026-11-30T08:10:53.502Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-018",
+          "occurredAt": "2026-11-30T08:10:53.521Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-019",
+          "occurredAt": "2026-11-30T08:14:23.958Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-020",
+          "occurredAt": "2026-11-30T08:14:23.977Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-021",
+          "occurredAt": "2026-11-30T08:14:23.994Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-022",
+          "occurredAt": "2026-11-30T08:14:24.010Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-023",
+          "occurredAt": "2026-11-30T08:14:24.027Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-024",
+          "occurredAt": "2026-11-30T08:14:24.043Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 6: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-025",
+          "occurredAt": "2026-11-30T08:14:24.060Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-026",
+          "occurredAt": "2026-11-30T08:14:24.076Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: customer response recorded by Development Test Admin via phone; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-27",
+          "occurredAt": "2026-11-30T12:53:43.050Z",
+          "status": "working",
+          "message": "Unit recovery status checked against the current data source.",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-028",
+          "occurredAt": "2026-11-30T12:54:19.394Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 1: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-029",
+          "occurredAt": "2026-11-30T12:54:19.417Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 2: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-030",
+          "occurredAt": "2026-11-30T12:54:19.434Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 3: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-031",
+          "occurredAt": "2026-11-30T12:54:19.450Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 4: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-032",
+          "occurredAt": "2026-11-30T12:54:19.469Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 5: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-033",
+          "occurredAt": "2026-11-30T12:54:19.487Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 6: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-034",
+          "occurredAt": "2026-11-30T12:54:19.505Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 7: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        },
+        {
+          "id": "SYN-TICKET-023-ACT-035",
+          "occurredAt": "2026-11-30T12:54:19.525Z",
+          "status": "onsite_request",
+          "message": "Unit Nada Offline Unit 8: technician request saved in Development for Synthetic Technician One. Technician delivery remains Pending Integration.",
+          "customerVisible": false,
+          "actionKind": "onsite_requested"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.224Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:23.958Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 1 (NADA-DEVICE-001)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.394Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.272Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:23.977Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 2 (NADA-DEVICE-002)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.417Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.305Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:23.994Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 3 (NADA-DEVICE-003)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.434Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-038",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.342Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-20T04:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:24.010Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 4 (NADA-DEVICE-004)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.450Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-039",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.395Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-20T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:24.027Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 5 (NADA-DEVICE-005)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.469Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-040",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.433Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-20T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:24.043Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 6 (NADA-DEVICE-006)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.487Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-041",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.468Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-20T10:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:24.060Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 7 (NADA-DEVICE-007)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.505Z"
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-042",
+          "checkMessageAttemptedAt": "2026-11-30T08:10:53.502Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T12:53:43.050Z",
+          "lastMessageTime": "2026-11-20T12:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T08:14:24.076Z",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "76890000786",
+          "customerContactNote": "نتات",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-001",
+            "technicianName": "Synthetic Technician One",
+            "visitAt": "2026-11-26T12:58:00.000Z",
+            "problemDescription": "Affected unit: Nada Offline Unit 8 (NADA-DEVICE-008)\nنمتظمك",
+            "status": "development_saved",
+            "recordedAt": "2026-11-30T12:54:19.525Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-82d6a859-bc3b-4ad9-ad45-e7b187b1ac8c",
+      "ticketNumber": "SYN-ADMIN-TICKET-82d6a859-bc3b-4ad9-ad45-e7b187b1ac8c",
+      "createdAt": "2026-11-24T11:50:16.910Z",
+      "accountId": "SYN-ACCOUNT-002",
+      "accountName": "Synthetic Customer A",
+      "unitIds": [
+        "SYN-UNIT-025"
+      ],
+      "title": "تةلاىلاة",
+      "description": "نواةلالن",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-CUSTOMER-A",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Synthetic Customer A",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-82d6a859-bc3b-4ad9-ad45-e7b187b1ac8c-ACT-001",
+          "occurredAt": "2026-11-24T11:50:16.910Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-82d6a859-bc3b-4ad9-ad45-e7b187b1ac8c"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-542da999-866c-4150-8812-546e6b7fd92a",
+      "ticketNumber": "SYN-ADMIN-TICKET-542da999-866c-4150-8812-546e6b7fd92a",
+      "createdAt": "2026-11-24T11:51:30.190Z",
+      "accountId": "SYN-ACCOUNT-002",
+      "accountName": "Synthetic Customer A",
+      "unitIds": [
+        "SYN-UNIT-025"
+      ],
+      "title": "ةر",
+      "description": "رنلاوزة",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-CUSTOMER-A",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Synthetic Customer A",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-542da999-866c-4150-8812-546e6b7fd92a-ACT-001",
+          "occurredAt": "2026-11-24T11:51:30.190Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-542da999-866c-4150-8812-546e6b7fd92a"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-a5c1f6f6-62f4-4dea-80ac-b3967741146b",
+      "ticketNumber": "SYN-ADMIN-TICKET-a5c1f6f6-62f4-4dea-80ac-b3967741146b",
+      "createdAt": "2026-11-24T11:53:52.126Z",
+      "accountId": "SYN-ACCOUNT-002",
+      "accountName": "Synthetic Customer A",
+      "unitIds": [
+        "SYN-UNIT-025"
+      ],
+      "title": "لانوة",
+      "description": "زلاوةؤ",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-CUSTOMER-A",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Synthetic Customer A",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-a5c1f6f6-62f4-4dea-80ac-b3967741146b-ACT-001",
+          "occurredAt": "2026-11-24T11:53:52.126Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-a5c1f6f6-62f4-4dea-80ac-b3967741146b"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-2f2b41e5-f8cb-47e8-9e8e-26125c475f02",
+      "ticketNumber": "SYN-ADMIN-TICKET-2f2b41e5-f8cb-47e8-9e8e-26125c475f02",
+      "createdAt": "2026-11-24T12:04:12.783Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-037",
+        "SYN-UNIT-038"
+      ],
+      "title": "رةولا",
+      "description": "وزلاة",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-2f2b41e5-f8cb-47e8-9e8e-26125c475f02-ACT-001",
+          "occurredAt": "2026-11-24T12:04:12.783Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-2f2b41e5-f8cb-47e8-9e8e-26125c475f02"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-8242eae6-1445-40aa-812f-7d3f8ff8782b",
+      "ticketNumber": "SYN-ADMIN-TICKET-8242eae6-1445-40aa-812f-7d3f8ff8782b",
+      "createdAt": "2026-11-24T12:10:49.364Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-037",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039"
+      ],
+      "title": "رلاةو",
+      "description": "لاى",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-8242eae6-1445-40aa-812f-7d3f8ff8782b-ACT-001",
+          "occurredAt": "2026-11-24T12:10:49.364Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-8242eae6-1445-40aa-812f-7d3f8ff8782b"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-a7b6ad35-b78f-4c10-b9f0-07f43daaf419",
+      "ticketNumber": "SYN-ADMIN-TICKET-a7b6ad35-b78f-4c10-b9f0-07f43daaf419",
+      "createdAt": "2026-11-24T12:21:37.105Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-036"
+      ],
+      "title": "وزة",
+      "description": "ظزو",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-a7b6ad35-b78f-4c10-b9f0-07f43daaf419-ACT-001",
+          "occurredAt": "2026-11-24T12:21:37.105Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-a7b6ad35-b78f-4c10-b9f0-07f43daaf419"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59",
+      "ticketNumber": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59",
+      "createdAt": "2026-11-24T12:33:13.616Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-037",
+        "SYN-UNIT-036"
+      ],
+      "title": "ىلا",
+      "description": "لبلا",
+      "priority": "medium",
+      "status": "working",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-001",
+          "occurredAt": "2026-11-24T12:33:13.616Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-002",
+          "occurredAt": "2026-11-30T15:15:57.530Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-003",
+          "occurredAt": "2026-11-30T15:16:01.415Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-004",
+          "occurredAt": "2026-11-30T15:16:01.506Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-005",
+          "occurredAt": "2026-11-30T15:16:01.565Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-006",
+          "occurredAt": "2026-11-30T15:16:01.634Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-EVENT-7",
+          "occurredAt": "2026-11-30T15:16:27.930Z",
+          "status": "working",
+          "message": "Customer confirmation recorded for 2 units.",
+          "customerVisible": true,
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin",
+          "actionKind": "status_changed",
+          "notificationEvent": "ticket_status_changed"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59-ACT-8",
+          "occurredAt": "2026-11-30T15:16:38.253Z",
+          "status": "working",
+          "message": "Unit recovery status checked against the current data source.",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-ebf2c5bf-2aec-46be-9d94-79eaeda2fc59",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-11-30T15:16:01.415Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T15:16:38.253Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "1234567890-",
+          "customerContactNote": "تنانمتاتن",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T15:16:27.930Z"
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-11-30T15:16:01.565Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T15:16:38.253Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "1234567890-",
+          "customerContactNote": "تنانمتاتن",
+          "customerContactedAt": "2026-11-30T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T15:16:27.930Z"
+        }
+      ]
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-db49a4d4-5e01-4380-aac8-5d7acc700632",
+      "ticketNumber": "SYN-ADMIN-TICKET-db49a4d4-5e01-4380-aac8-5d7acc700632",
+      "createdAt": "2026-11-24T12:56:46.574Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036"
+      ],
+      "title": "تا",
+      "description": "تىلاا",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-db49a4d4-5e01-4380-aac8-5d7acc700632-ACT-001",
+          "occurredAt": "2026-11-24T12:56:46.574Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-db49a4d4-5e01-4380-aac8-5d7acc700632"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589",
+      "ticketNumber": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589",
+      "createdAt": "2026-11-25T08:09:48.834Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036"
+      ],
+      "title": "klty",
+      "description": "jh",
+      "priority": "medium",
+      "status": "working",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-28T11:07:46.417Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:07:46.434Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ],
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589-ACT-001",
+          "occurredAt": "2026-11-25T08:09:48.834Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589-ACT-002",
+          "occurredAt": "2026-11-28T11:07:44.051Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589-ACT-003",
+          "occurredAt": "2026-11-28T11:07:46.417Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589-ACT-004",
+          "occurredAt": "2026-11-28T11:07:46.434Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-d2e66d8b-0a31-4793-b036-2f99c1556589"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-dbf821af-ae87-4e01-b3eb-7b696f2eeaac",
+      "ticketNumber": "SYN-ADMIN-TICKET-dbf821af-ae87-4e01-b3eb-7b696f2eeaac",
+      "createdAt": "2026-11-25T08:35:58.558Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-038",
+        "SYN-UNIT-037",
+        "SYN-UNIT-036"
+      ],
+      "title": "ef",
+      "description": "er",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-dbf821af-ae87-4e01-b3eb-7b696f2eeaac-ACT-001",
+          "occurredAt": "2026-11-25T08:35:58.558Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-dbf821af-ae87-4e01-b3eb-7b696f2eeaac"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-15f5b43c-ce6d-4b27-883e-9b56457e3b3e",
+      "ticketNumber": "SYN-ADMIN-TICKET-15f5b43c-ce6d-4b27-883e-9b56457e3b3e",
+      "createdAt": "2026-11-26T09:01:35.423Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-037"
+      ],
+      "title": "وز",
+      "description": "وم",
+      "priority": "medium",
+      "status": "new",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": null,
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-15f5b43c-ce6d-4b27-883e-9b56457e3b3e-ACT-001",
+          "occurredAt": "2026-11-26T09:01:35.423Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-15f5b43c-ce6d-4b27-883e-9b56457e3b3e"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933",
+      "ticketNumber": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933",
+      "createdAt": "2026-11-26T09:20:54.336Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-037"
+      ],
+      "title": "ؤ",
+      "description": "بفقل",
+      "priority": "medium",
+      "status": "working",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-11-28T08:52:50.005Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T08:52:50.022Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ],
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933-ACT-001",
+          "occurredAt": "2026-11-26T09:20:54.336Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933-ACT-002",
+          "occurredAt": "2026-11-28T08:52:45.526Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933-ACT-003",
+          "occurredAt": "2026-11-28T08:52:50.005Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933-ACT-004",
+          "occurredAt": "2026-11-28T08:52:50.022Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-e8c54045-64d8-4a93-90c7-4cec4765a933"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234",
+      "ticketNumber": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234",
+      "createdAt": "2026-11-28T10:44:00.224Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-036",
+        "SYN-UNIT-037",
+        "SYN-UNIT-035"
+      ],
+      "title": "nada",
+      "description": "fdg",
+      "priority": "high",
+      "status": "working",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-11-28T11:01:02.921Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:01:02.934Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline"
+        },
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-11-28T11:09:30.427Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:09:30.446Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline"
+        },
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-28T11:10:33.426Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:10:33.435Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ],
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-001",
+          "occurredAt": "2026-11-28T10:44:00.224Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-002",
+          "occurredAt": "2026-11-28T11:00:57.392Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-003",
+          "occurredAt": "2026-11-28T11:01:02.921Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-004",
+          "occurredAt": "2026-11-28T11:01:02.934Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-005",
+          "occurredAt": "2026-11-28T11:09:30.427Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-006",
+          "occurredAt": "2026-11-28T11:09:30.446Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-007",
+          "occurredAt": "2026-11-28T11:10:33.426Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234-ACT-008",
+          "occurredAt": "2026-11-28T11:10:33.435Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-d3502337-bc5f-4880-a8a0-b89e77bbc234"
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976",
+      "ticketNumber": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976",
+      "createdAt": "2026-11-28T10:56:02.863Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035"
+      ],
+      "title": "nada",
+      "description": "fb",
+      "priority": "low",
+      "status": "working",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-28T10:56:59.791Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T10:56:59.802Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-28T10:57:35.673Z",
+          "customerContactedAt": "2026-11-03T10:00:00.000Z",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "01099429239",
+          "customerContactNote": "rtgf",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        }
+      ],
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976-ACT-001",
+          "occurredAt": "2026-11-28T10:56:02.863Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976-ACT-002",
+          "occurredAt": "2026-11-28T10:56:56.808Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976-ACT-003",
+          "occurredAt": "2026-11-28T10:56:59.791Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976-ACT-004",
+          "occurredAt": "2026-11-28T10:56:59.802Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976-ACT-005",
+          "occurredAt": "2026-11-28T10:57:35.673Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: customer response recorded by Development Test Admin via whatsapp; customer reported a problem; technician review required.",
+          "customerVisible": false,
+          "actionKind": "support_note",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976-EVENT-6",
+          "occurredAt": "2026-12-01T09:22:49.587Z",
+          "status": "working",
+          "customerVisible": true,
+          "message": "New reply from Nada Test Customer: منم",
+          "notificationEvent": "ticket_status_changed",
+          "actorId": "SYN-USER-NADA",
+          "actorName": "Nada Test Customer",
+          "actionKind": "support_note"
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-f2a4b8f0-0a6e-41aa-9b65-bf671f122976",
+      "messages": [
+        {
+          "senderName": "Nada Test Customer",
+          "senderRole": "customer",
+          "message": "منم",
+          "createdAt": "2026-12-01T09:22:49.587Z"
+        }
+      ]
+    },
+    {
+      "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080",
+      "ticketNumber": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080",
+      "createdAt": "2026-11-28T11:02:51.846Z",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-037"
+      ],
+      "title": "Offline units",
+      "description": "offline",
+      "priority": "medium",
+      "status": "working",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-11-28T11:03:09.972Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:03:09.983Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "stopped",
+          "customerRespondedAt": "2026-11-28T11:15:53.989Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "245435",
+          "customerContactNote": "fdgdgsdf",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        },
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-11-28T11:06:57.266Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:06:57.276Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "stopped",
+          "customerRespondedAt": "2026-11-28T11:15:53.998Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "245435",
+          "customerContactNote": "fdgdgsdf",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-11-28T11:15:41.149Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-28T11:15:41.158Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerResponse": "stopped",
+          "customerRespondedAt": "2026-11-28T11:15:54.008Z",
+          "customerContactedAt": "2026-11-28T10:00:00.000Z",
+          "customerContactMethod": "phone",
+          "customerContactDetail": "245435",
+          "customerContactNote": "fdgdgsdf",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin"
+        }
+      ],
+      "activity": [
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-001",
+          "occurredAt": "2026-11-28T11:02:51.846Z",
+          "status": "new",
+          "message": "Development Admin created this simulated ticket on behalf of the customer.",
+          "customerVisible": false
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-002",
+          "occurredAt": "2026-11-28T11:03:07.241Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": false,
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-003",
+          "occurredAt": "2026-11-28T11:03:09.972Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-004",
+          "occurredAt": "2026-11-28T11:03:09.983Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-005",
+          "occurredAt": "2026-11-28T11:06:57.266Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-006",
+          "occurredAt": "2026-11-28T11:06:57.276Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-007",
+          "occurredAt": "2026-11-28T11:15:41.149Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-008",
+          "occurredAt": "2026-11-28T11:15:41.158Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-009",
+          "occurredAt": "2026-11-28T11:15:53.989Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: customer response recorded by Development Test Admin via phone; customer confirmed it is stopped; no technician required.",
+          "customerVisible": false,
+          "actionKind": "support_note",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-010",
+          "occurredAt": "2026-11-28T11:15:53.998Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: customer response recorded by Development Test Admin via phone; customer confirmed it is stopped; no technician required.",
+          "customerVisible": false,
+          "actionKind": "support_note",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080-ACT-011",
+          "occurredAt": "2026-11-28T11:15:54.008Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: customer response recorded by Development Test Admin via phone; customer confirmed it is stopped; no technician required.",
+          "customerVisible": false,
+          "actionKind": "support_note",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "legacyBrowserId": "SYN-ADMIN-TICKET-337039f7-f0cc-4c0d-8ad2-c523e44db080"
+    },
+    {
+      "id": "SYN-TICKET-024",
+      "ticketNumber": "SYN-TICKET-024",
+      "createdAt": "2026-11-30T15:41:59.771Z",
+      "unitIds": [
+        "SYN-UNIT-037",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039",
+        "SYN-UNIT-042"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "ناتا",
+      "description": "وزة",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "activity": [
+        {
+          "id": "SYN-TICKET-024-ACT-001",
+          "occurredAt": "2026-11-30T15:41:59.771Z",
+          "status": "new",
+          "message": "Development Test Admin opened this support ticket on behalf of Nada Test Customer.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_created",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-002",
+          "occurredAt": "2026-11-30T15:42:21.908Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-003",
+          "occurredAt": "2026-11-30T15:42:26.553Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-004",
+          "occurredAt": "2026-11-30T15:42:26.613Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-005",
+          "occurredAt": "2026-11-30T15:42:26.683Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-006",
+          "occurredAt": "2026-11-30T15:42:26.789Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-007",
+          "occurredAt": "2026-11-30T15:42:26.864Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-008",
+          "occurredAt": "2026-11-30T15:42:26.934Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-009",
+          "occurredAt": "2026-11-30T15:42:26.978Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-024-ACT-010",
+          "occurredAt": "2026-11-30T15:42:27.041Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-024-EVENT-11",
+          "occurredAt": "2026-11-30T15:42:48.330Z",
+          "status": "working",
+          "message": "Customer confirmation recorded for 4 units.",
+          "customerVisible": true,
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin",
+          "actionKind": "status_changed",
+          "notificationEvent": "ticket_status_changed"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-11-30T15:42:26.553Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T15:42:26.613Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تتاتن",
+          "customerContactedAt": "2026-11-25T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T15:42:48.330Z"
+        },
+        {
+          "unitId": "SYN-UNIT-038",
+          "checkMessageAttemptedAt": "2026-11-30T15:42:26.683Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T15:42:26.789Z",
+          "lastMessageTime": "2026-11-20T04:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تتاتن",
+          "customerContactedAt": "2026-11-25T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T15:42:48.330Z"
+        },
+        {
+          "unitId": "SYN-UNIT-039",
+          "checkMessageAttemptedAt": "2026-11-30T15:42:26.864Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T15:42:26.934Z",
+          "lastMessageTime": "2026-11-20T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تتاتن",
+          "customerContactedAt": "2026-11-25T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T15:42:48.330Z"
+        },
+        {
+          "unitId": "SYN-UNIT-042",
+          "checkMessageAttemptedAt": "2026-11-30T15:42:26.978Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-11-30T15:42:27.041Z",
+          "lastMessageTime": "2026-11-20T12:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تتاتن",
+          "customerContactedAt": "2026-11-25T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-11-30T15:42:48.330Z"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-025",
+      "ticketNumber": "SYN-TICKET-025",
+      "createdAt": "2026-11-30T15:44:16.191Z",
+      "unitIds": [
+        "SYN-UNIT-038",
+        "SYN-UNIT-041"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "jk",
+      "description": "jk",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-025-ACT-001",
+          "occurredAt": "2026-11-30T15:44:16.191Z",
+          "status": "new",
+          "message": "Support request received.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_created",
+          "actorId": "SYN-USER-NADA",
+          "actorName": "Nada Test Customer"
+        },
+        {
+          "id": "SYN-TICKET-025-ACT-002",
+          "occurredAt": "2026-12-01T14:55:52.493Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin"
+    },
+    {
+      "id": "SYN-TICKET-026",
+      "ticketNumber": "SYN-TICKET-026",
+      "createdAt": "2026-12-01T09:15:06.208Z",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039",
+        "SYN-UNIT-042",
+        "SYN-UNIT-041"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "new",
+      "priority": "medium",
+      "title": "ةوى",
+      "description": "ةوى",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-026-ACT-001",
+          "occurredAt": "2026-12-01T09:15:06.208Z",
+          "status": "new",
+          "message": "Support request received.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_created",
+          "actorId": "SYN-USER-NADA",
+          "actorName": "Nada Test Customer"
+        },
+        {
+          "id": "SYN-TICKET-026-EVENT-2",
+          "occurredAt": "2026-12-01T09:15:19.025Z",
+          "status": "new",
+          "customerVisible": true,
+          "message": "New reply from Nada Test Customer: طكزك",
+          "notificationEvent": "ticket_status_changed",
+          "actorId": "SYN-USER-NADA",
+          "actorName": "Nada Test Customer",
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-026-EVENT-3",
+          "occurredAt": "2026-12-01T09:15:23.044Z",
+          "status": "new",
+          "customerVisible": true,
+          "message": "New reply from Nada Test Customer: زو",
+          "notificationEvent": "ticket_status_changed",
+          "actorId": "SYN-USER-NADA",
+          "actorName": "Nada Test Customer",
+          "actionKind": "support_note"
+        },
+        {
+          "id": "SYN-TICKET-026-EDIT-1",
+          "occurredAt": "2026-12-02T07:51:27.815Z",
+          "status": "new",
+          "customerVisible": true,
+          "message": "Customer edited the ticket before support acceptance. Units added: Nada Offline Unit 8, Nada Offline Unit 7.",
+          "actionKind": "support_note",
+          "notificationEvent": "ticket_status_changed",
+          "actorId": "SYN-USER-NADA",
+          "actorName": "Nada Test Customer"
+        }
+      ],
+      "ownerId": null,
+      "messages": [
+        {
+          "senderName": "Nada Test Customer",
+          "senderRole": "customer",
+          "message": "طكزك",
+          "createdAt": "2026-12-01T09:15:19.025Z"
+        },
+        {
+          "senderName": "Nada Test Customer",
+          "senderRole": "customer",
+          "message": "زو",
+          "createdAt": "2026-12-01T09:15:23.044Z"
+        }
+      ],
+      "editHistory": [
+        {
+          "version": 1,
+          "editedAt": "2026-12-02T07:51:27.815Z",
+          "editorId": "SYN-USER-NADA",
+          "editorName": "Nada Test Customer",
+          "before": {
+            "title": "ةوى",
+            "unitIds": [
+              "SYN-UNIT-035",
+              "SYN-UNIT-036",
+              "SYN-UNIT-038",
+              "SYN-UNIT-039"
+            ]
+          },
+          "after": {
+            "title": "ةوى",
+            "unitIds": [
+              "SYN-UNIT-035",
+              "SYN-UNIT-036",
+              "SYN-UNIT-038",
+              "SYN-UNIT-039",
+              "SYN-UNIT-042",
+              "SYN-UNIT-041"
+            ]
+          }
+        }
+      ],
+      "editVersion": 1
+    },
+    {
+      "id": "SYN-TICKET-027",
+      "ticketNumber": "SYN-TICKET-027",
+      "title": "Training simulation — maintenance cycle",
+      "description": "Dedicated simulation ticket. Device state and delivery outcomes here are simulated and do not modify other tickets or contact external services.",
+      "status": "working",
+      "priority": "medium",
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "accountId": "SYN-ACCOUNT-004",
+      "accountName": "Nada Test Customer",
+      "unitIds": [
+        "SYN-UNIT-035",
+        "SYN-UNIT-036",
+        "SYN-UNIT-037",
+        "SYN-UNIT-038",
+        "SYN-UNIT-039",
+        "SYN-UNIT-040",
+        "SYN-UNIT-041",
+        "SYN-UNIT-042"
+      ],
+      "createdAt": "2026-12-01T14:18:09.944Z",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "customerUserId": "SYN-USER-NADA",
+      "activity": [
+        {
+          "id": "SYN-TICKET-027-SIM-CREATED",
+          "status": "new",
+          "occurredAt": "2026-12-01T14:18:09.944Z",
+          "customerVisible": false,
+          "message": "SIMULATION ONLY. No external message or device command will be sent.",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-002",
+          "occurredAt": "2026-12-01T14:34:07.479Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-003",
+          "occurredAt": "2026-12-01T14:34:10.211Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-004",
+          "occurredAt": "2026-12-01T14:34:10.242Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-005",
+          "occurredAt": "2026-12-01T14:34:10.282Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-006",
+          "occurredAt": "2026-12-01T14:34:10.344Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-007",
+          "occurredAt": "2026-12-01T14:34:10.387Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-008",
+          "occurredAt": "2026-12-01T14:34:10.432Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-009",
+          "occurredAt": "2026-12-01T14:34:10.468Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-010",
+          "occurredAt": "2026-12-01T14:34:10.507Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-011",
+          "occurredAt": "2026-12-01T14:34:10.548Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-012",
+          "occurredAt": "2026-12-01T14:34:10.586Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 5: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-013",
+          "occurredAt": "2026-12-01T14:34:10.619Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 6: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-014",
+          "occurredAt": "2026-12-01T14:34:10.685Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 6: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-015",
+          "occurredAt": "2026-12-01T14:34:10.735Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-016",
+          "occurredAt": "2026-12-01T14:34:10.774Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-017",
+          "occurredAt": "2026-12-01T14:34:10.823Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-018",
+          "occurredAt": "2026-12-01T14:34:10.870Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 8: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-027-EVENT-19",
+          "occurredAt": "2026-12-01T14:34:43.522Z",
+          "status": "working",
+          "message": "SIMULATION: Customer confirmation recorded for 8 units.",
+          "customerVisible": true,
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin",
+          "actionKind": "status_changed",
+          "notificationEvent": "ticket_status_changed"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-20",
+          "occurredAt": "2026-12-01T14:46:29.071Z",
+          "status": "working",
+          "message": "Unit recovery status checked against the current data source.",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-027-ACT-21",
+          "occurredAt": "2026-12-01T14:46:32.105Z",
+          "status": "working",
+          "message": "Unit recovery status checked against the current data source.",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "simulation": {
+        "enabled": true,
+        "units": [
+          {
+            "id": "SYN-UNIT-035",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.944Z"
+          },
+          {
+            "id": "SYN-UNIT-036",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          },
+          {
+            "id": "SYN-UNIT-037",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          },
+          {
+            "id": "SYN-UNIT-038",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          },
+          {
+            "id": "SYN-UNIT-039",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          },
+          {
+            "id": "SYN-UNIT-040",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          },
+          {
+            "id": "SYN-UNIT-041",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          },
+          {
+            "id": "SYN-UNIT-042",
+            "isOffline": true,
+            "lastMessageTime": "2026-11-29T14:18:09.945Z"
+          }
+        ],
+        "deliveries": []
+      },
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.211Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.944Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.282Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.387Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-038",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.468Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-039",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.548Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-040",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.619Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-041",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.735Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        },
+        {
+          "unitId": "SYN-UNIT-042",
+          "checkMessageAttemptedAt": "2026-12-01T14:34:10.823Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:46:32.105Z",
+          "lastMessageTime": "2026-11-29T14:18:09.945Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "ع78690-098",
+          "customerContactNote": "توىاتنوى",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:34:43.522Z"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-028",
+      "ticketNumber": "SYN-TICKET-028",
+      "createdAt": "2026-12-01T14:56:15.469Z",
+      "unitIds": [
+        "SYN-UNIT-037",
+        "SYN-UNIT-036",
+        "SYN-UNIT-041"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "working",
+      "priority": "medium",
+      "title": "ىةلا",
+      "description": "نىن",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "activity": [
+        {
+          "id": "SYN-TICKET-028-ACT-001",
+          "occurredAt": "2026-12-01T14:56:15.469Z",
+          "status": "new",
+          "message": "Development Test Admin opened this support ticket on behalf of Nada Test Customer.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_created",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-002",
+          "occurredAt": "2026-12-01T14:56:30.747Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-003",
+          "occurredAt": "2026-12-01T14:56:33.456Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-004",
+          "occurredAt": "2026-12-01T14:56:33.604Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-005",
+          "occurredAt": "2026-12-01T14:56:33.654Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-006",
+          "occurredAt": "2026-12-01T14:56:33.704Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-007",
+          "occurredAt": "2026-12-01T14:56:33.790Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-008",
+          "occurredAt": "2026-12-01T14:56:33.839Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 7: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-028-EVENT-9",
+          "occurredAt": "2026-12-01T14:57:00.749Z",
+          "status": "working",
+          "message": "Customer confirmation recorded for 3 units.",
+          "customerVisible": true,
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin",
+          "actionKind": "status_changed",
+          "notificationEvent": "ticket_status_changed"
+        },
+        {
+          "id": "SYN-TICKET-028-ACT-10",
+          "occurredAt": "2026-12-01T14:57:06.647Z",
+          "status": "working",
+          "message": "Unit recovery status checked against the current data source.",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-12-01T14:56:33.456Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:57:06.647Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تنانتو",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:57:00.749Z"
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-12-01T14:56:33.654Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:57:06.647Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تنانتو",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:57:00.749Z"
+        },
+        {
+          "unitId": "SYN-UNIT-041",
+          "checkMessageAttemptedAt": "2026-12-01T14:56:33.790Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-01T14:57:06.647Z",
+          "lastMessageTime": "2026-11-20T10:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "34567890",
+          "customerContactNote": "تنانتو",
+          "customerContactedAt": "2026-12-01T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-01T14:57:00.749Z"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-029",
+      "ticketNumber": "SYN-TICKET-029",
+      "createdAt": "2026-12-02T07:58:50.301Z",
+      "unitIds": [
+        "SYN-UNIT-025"
+      ],
+      "accountId": "SYN-ACCOUNT-002",
+      "status": "working",
+      "priority": "medium",
+      "title": "offline",
+      "description": "fk",
+      "accountName": "Synthetic Customer A",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-CUSTOMER-A",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Synthetic Customer A",
+      "activity": [
+        {
+          "id": "SYN-TICKET-029-ACT-001",
+          "occurredAt": "2026-12-02T07:58:50.301Z",
+          "status": "new",
+          "message": "Development Test Admin opened this support ticket on behalf of Synthetic Customer A.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_created",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-029-ACT-002",
+          "occurredAt": "2026-12-02T07:59:04.412Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-029-ACT-003",
+          "occurredAt": "2026-12-02T07:59:13.996Z",
+          "status": "working",
+          "message": "Unit SYN-UNIT-025: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-029-ACT-004",
+          "occurredAt": "2026-12-02T07:59:14.091Z",
+          "status": "working",
+          "message": "Unit SYN-UNIT-025: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-025",
+          "checkMessageAttemptedAt": "2026-12-02T07:59:13.996Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-02T07:59:14.091Z",
+          "lastMessageTime": "2026-11-19T00:00:00.000Z",
+          "refreshResult": "offline"
+        }
+      ]
+    },
+    {
+      "id": "SYN-TICKET-030",
+      "ticketNumber": "SYN-TICKET-030",
+      "createdAt": "2026-12-02T08:00:00.447Z",
+      "unitIds": [
+        "SYN-UNIT-037",
+        "SYN-UNIT-036",
+        "SYN-UNIT-035",
+        "SYN-UNIT-038"
+      ],
+      "accountId": "SYN-ACCOUNT-004",
+      "status": "onsite_request",
+      "priority": "medium",
+      "title": "iffline",
+      "description": "jg",
+      "accountName": "Nada Test Customer",
+      "createdByUserId": "SYN-USER-ADMIN-NADA",
+      "customerUserId": "SYN-USER-NADA",
+      "createdByAdminId": "SYN-USER-ADMIN-NADA",
+      "createdByAdminName": "Development Test Admin",
+      "createdOnBehalfOfName": "Nada Test Customer",
+      "activity": [
+        {
+          "id": "SYN-TICKET-030-ACT-001",
+          "occurredAt": "2026-12-02T08:00:00.447Z",
+          "status": "new",
+          "message": "Development Test Admin opened this support ticket on behalf of Nada Test Customer.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_created",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-002",
+          "occurredAt": "2026-12-02T08:00:12.644Z",
+          "status": "working",
+          "message": "Ticket accepted and moved to Working.",
+          "customerVisible": true,
+          "notificationEvent": "ticket_status_changed",
+          "actionKind": "ownership_taken",
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-003",
+          "occurredAt": "2026-12-02T08:00:37.965Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-004",
+          "occurredAt": "2026-12-02T08:00:38.120Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 3: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-005",
+          "occurredAt": "2026-12-02T08:00:38.235Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-006",
+          "occurredAt": "2026-12-02T08:00:38.349Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 2: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-007",
+          "occurredAt": "2026-12-02T08:00:38.409Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-008",
+          "occurredAt": "2026-12-02T08:00:38.561Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 1: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-009",
+          "occurredAt": "2026-12-02T08:00:38.619Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: check message remains Pending Integration; no command was sent.",
+          "customerVisible": false,
+          "actionKind": "sms_prepared"
+        },
+        {
+          "id": "SYN-TICKET-030-ACT-010",
+          "occurredAt": "2026-12-02T08:00:38.694Z",
+          "status": "working",
+          "message": "Unit Nada Offline Unit 4: status refreshed from the Development data source (offline).",
+          "customerVisible": false,
+          "actionKind": "remote_troubleshooting"
+        },
+        {
+          "id": "SYN-TICKET-030-EVENT-11",
+          "occurredAt": "2026-12-02T08:02:50.568Z",
+          "status": "working",
+          "message": "Customer confirmation recorded for 4 units.",
+          "customerVisible": true,
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin",
+          "actionKind": "status_changed",
+          "notificationEvent": "ticket_status_changed"
+        },
+        {
+          "id": "SYN-TICKET-030-EVENT-12",
+          "occurredAt": "2026-12-02T08:04:30.155Z",
+          "status": "onsite_request",
+          "message": "Onsite visit scheduled with Synthetic Technician Two for 2026-12-03T09:04:00.000Z at https://maps.app.goo.gl/iih9fzGctZK2Fx458. Technician delivery is pending integration.",
+          "customerVisible": true,
+          "actorId": "SYN-USER-ADMIN-NADA",
+          "actorName": "Development Test Admin",
+          "actionKind": "status_changed",
+          "notificationEvent": "ticket_onsite_assigned"
+        }
+      ],
+      "ownerId": "SYN-USER-ADMIN-NADA",
+      "ownerName": "Development Test Admin",
+      "unitWorkflow": [
+        {
+          "unitId": "SYN-UNIT-037",
+          "checkMessageAttemptedAt": "2026-12-02T08:00:37.965Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-02T08:00:38.120Z",
+          "lastMessageTime": "2026-11-20T02:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "875456",
+          "customerContactNote": "ghgh",
+          "customerContactedAt": "2026-12-02T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-02T08:02:50.568Z",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-002",
+            "technicianName": "Synthetic Technician Two",
+            "visitAt": "2026-12-03T09:04:00.000Z",
+            "problemDescription": "fjghfjh",
+            "status": "development_saved",
+            "recordedAt": "2026-12-02T08:04:30.155Z",
+            "visitId": "SYN-TICKET-030-VISIT-1"
+          },
+          "repair": {
+            "status": "Waiting for Technician",
+            "reviewHistory": []
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-036",
+          "checkMessageAttemptedAt": "2026-12-02T08:00:38.235Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-02T08:00:38.349Z",
+          "lastMessageTime": "2026-11-19T08:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "875456",
+          "customerContactNote": "ghgh",
+          "customerContactedAt": "2026-12-02T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-02T08:02:50.568Z",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-002",
+            "technicianName": "Synthetic Technician Two",
+            "visitAt": "2026-12-03T09:04:00.000Z",
+            "problemDescription": "fjghfjh",
+            "status": "development_saved",
+            "recordedAt": "2026-12-02T08:04:30.155Z",
+            "visitId": "SYN-TICKET-030-VISIT-1"
+          },
+          "repair": {
+            "status": "Waiting for Technician",
+            "reviewHistory": []
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-035",
+          "checkMessageAttemptedAt": "2026-12-02T08:00:38.409Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-02T08:00:38.561Z",
+          "lastMessageTime": "2026-11-19T06:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "875456",
+          "customerContactNote": "ghgh",
+          "customerContactedAt": "2026-12-02T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-02T08:02:50.568Z",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-002",
+            "technicianName": "Synthetic Technician Two",
+            "visitAt": "2026-12-03T09:04:00.000Z",
+            "problemDescription": "fjghfjh",
+            "status": "development_saved",
+            "recordedAt": "2026-12-02T08:04:30.155Z",
+            "visitId": "SYN-TICKET-030-VISIT-1"
+          },
+          "repair": {
+            "status": "Waiting for Technician",
+            "reviewHistory": []
+          }
+        },
+        {
+          "unitId": "SYN-UNIT-038",
+          "checkMessageAttemptedAt": "2026-12-02T08:00:38.619Z",
+          "checkMessageStatus": "pending_integration",
+          "refreshedAt": "2026-12-02T08:00:38.694Z",
+          "lastMessageTime": "2026-11-20T04:00:00.000Z",
+          "refreshResult": "offline",
+          "customerContactMethod": "whatsapp",
+          "customerContactDetail": "875456",
+          "customerContactNote": "ghgh",
+          "customerContactedAt": "2026-12-02T10:00:00.000Z",
+          "customerResponseRecorderId": "SYN-USER-ADMIN-NADA",
+          "customerResponseRecorderName": "Development Test Admin",
+          "customerResponse": "problem",
+          "customerRespondedAt": "2026-12-02T08:02:50.568Z",
+          "technicianRequest": {
+            "technicianId": "SYN-TECH-002",
+            "technicianName": "Synthetic Technician Two",
+            "visitAt": "2026-12-03T09:04:00.000Z",
+            "problemDescription": "fjghfjh",
+            "status": "development_saved",
+            "recordedAt": "2026-12-02T08:04:30.155Z",
+            "visitId": "SYN-TICKET-030-VISIT-1"
+          },
+          "repair": {
+            "status": "Waiting for Technician",
+            "reviewHistory": []
+          }
+        }
+      ],
+      "onsite": {
+        "technician": {
+          "id": "SYN-TECH-002",
+          "displayName": "Synthetic Technician Two"
+        },
+        "visitAt": "2026-12-03T09:04:00.000Z",
+        "locationLabel": "https://maps.app.goo.gl/iih9fzGctZK2Fx458",
+        "mapUrl": "https://maps.app.goo.gl/iih9fzGctZK2Fx458",
+        "agreementNote": "jgkhb"
+      },
+      "visits": [
+        {
+          "technician": {
+            "id": "SYN-TECH-002",
+            "displayName": "Synthetic Technician Two"
+          },
+          "visitAt": "2026-12-03T09:04:00.000Z",
+          "locationLabel": "https://maps.app.goo.gl/iih9fzGctZK2Fx458",
+          "mapUrl": "https://maps.app.goo.gl/iih9fzGctZK2Fx458",
+          "agreementNote": "jgkhb",
+          "id": "SYN-TICKET-030-VISIT-1",
+          "unitIds": [
+            "SYN-UNIT-037",
+            "SYN-UNIT-036",
+            "SYN-UNIT-035",
+            "SYN-UNIT-038"
+          ],
+          "revision": 1,
+          "createdAt": "2026-12-02T08:04:30.155Z"
+        }
+      ]
+    }
+  ]
+}

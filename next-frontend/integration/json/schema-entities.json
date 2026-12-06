@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-synthetic-entities",
+  "title": "Shared synthetic entity source",
+  "type": "object",
+  "required": ["dataClassification", "companies", "accounts", "technicians", "units"],
+  "properties": {
+    "dataClassification": { "const": "synthetic" },
+    "companies": { "type": "array", "items": { "type": "object", "required": ["_id", "name"] } },
+    "accounts": { "type": "array", "items": { "type": "object", "required": ["id", "name"] } },
+    "technicians": { "type": "array", "items": { "type": "object", "required": ["id", "displayName"] } },
+    "units": { "type": "array", "items": { "type": "object", "required": ["id", "name", "companyId", "accountId"] } }
+  },
+  "additionalProperties": true
+}

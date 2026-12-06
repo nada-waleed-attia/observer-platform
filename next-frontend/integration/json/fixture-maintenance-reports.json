@@ -1,0 +1,48 @@
+{
+  "dataClassification": "synthetic",
+  "reports": [
+    {
+      "_id": "SYN-REPORT-001",
+      "reportNumber": "SYN-REPORT-001",
+      "companyId": "SYN-COMPANY-001",
+      "maintenanceDate": "2026-11-09",
+      "employeeName": "Synthetic Technician One",
+      "createdByName": "Synthetic Operator",
+      "result": "Completed",
+      "items": [{ "unitId": "SYN-UNIT-001", "imei": "SYN-IMEI-NEW-001", "oldImei": "SYN-IMEI-OLD-001", "serialNumber": "SYN-SERIAL-001", "oldSerialNumber": "SYN-SERIAL-OLD-001", "simNumber": "SYN-SIM-001", "oldSimNumber": "SYN-SIM-OLD-001", "notes": "Synthetic fixture record." }]
+    },
+    {
+      "_id": "SYN-REPORT-002",
+      "reportNumber": "SYN-REPORT-002",
+      "companyId": "SYN-COMPANY-001",
+      "maintenanceDate": "2026-11-12",
+      "employeeName": "Synthetic Technician Two",
+      "createdByName": "Synthetic Operator",
+      "result": "Battery replaced",
+      "items": [{ "unitId": "SYN-UNIT-002", "imei": "SYN-IMEI-002", "oldImei": "SYN-IMEI-OLD-002", "serialNumber": "SYN-SERIAL-002", "oldSerialNumber": "SYN-SERIAL-OLD-002", "simNumber": "SYN-SIM-002", "oldSimNumber": "SYN-SIM-OLD-002", "notes": "Synthetic battery diagnostic and replacement." }]
+    },
+    {
+      "_id": "SYN-REPORT-003",
+      "reportNumber": "SYN-REPORT-003",
+      "companyId": "SYN-COMPANY-002",
+      "maintenanceDate": "2026-11-15",
+      "employeeName": "Synthetic Technician One",
+      "createdByName": "Synthetic Operator",
+      "result": "Follow-up required",
+      "items": [
+        { "unitId": "SYN-UNIT-018", "imei": "SYN-IMEI-018", "oldImei": "SYN-IMEI-OLD-018", "serialNumber": "SYN-SERIAL-018", "oldSerialNumber": "SYN-SERIAL-OLD-018", "simNumber": "SYN-SIM-018", "oldSimNumber": "SYN-SIM-OLD-018", "notes": "Synthetic no-data inspection; wiring follow-up required." },
+        { "unitId": "SYN-UNIT-019", "imei": "SYN-IMEI-019", "oldImei": "SYN-IMEI-OLD-019", "serialNumber": "SYN-SERIAL-019", "oldSerialNumber": "SYN-SERIAL-OLD-019", "simNumber": "SYN-SIM-019", "oldSimNumber": "SYN-SIM-OLD-019", "notes": "Synthetic low-voltage test." }
+      ]
+    },
+    {
+      "_id": "SYN-REPORT-004",
+      "reportNumber": "SYN-REPORT-004",
+      "companyId": "SYN-COMPANY-002",
+      "maintenanceDate": "2026-11-17",
+      "employeeName": "Synthetic Technician Two",
+      "createdByName": "Synthetic Operator",
+      "result": "Completed",
+      "items": [{ "unitId": "SYN-UNIT-020", "imei": "SYN-IMEI-020", "oldImei": "SYN-IMEI-OLD-020", "serialNumber": "SYN-SERIAL-020", "oldSerialNumber": "SYN-SERIAL-OLD-020", "simNumber": "SYN-SIM-020", "oldSimNumber": "SYN-SIM-OLD-020", "notes": "Synthetic inspection complete." }]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+/* EDIT BY NADA: Runtime-only report states reuse Preview's existing green viewer, Cairo and controls. The landing design is unchanged. */
+#report-panel.report-dialog{margin:0;width:100%;height:100dvh;max-width:none;max-height:none;color:#304b35}
+#report-panel.report-dialog:not([open]){display:none!important}
+.report-dialog::backdrop{background:#eff4eb}
+.report-runtime-filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}
+.report-runtime-filters label{flex:1 1 155px;color:#42613d;font-size:13px}
+.report-runtime-filters input,.report-runtime-filters select{width:100%;background:#fffef9;color:#304b35;border-color:#c3d5b7;min-height:42px;font-family:Cairo,sans-serif}
+.report-runtime-filters select[multiple]{height:100px;overflow:auto}
+.report-runtime-filters button,.report-runtime-error button{padding:10px 14px;min-height:42px;background:#edf4e7;color:#42613d;border:1px solid #c3d5b7;border-radius:11px;font:700 13px Cairo,sans-serif}
+/* EDIT BY NADA: Compact sage feedback uses the approved palette without changing the report layout. */
+.report-runtime-error,.report-access-state{padding:10px 14px;border:1px solid #c3d5b7;border-radius:13px;background:#edf4e7;color:#42613d;font-size:13px;line-height:1.7}
+.report-access-state{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}
+.report-access-state button,.report-access-state a{margin:8px;padding:8px 12px;color:#355a37;background:#edf4e7;border:1px solid #c3d5b7;border-radius:10px;font-family:Cairo,sans-serif}
+.report-dialog .report-summary{max-height:50dvh;overflow:auto}
+.report-empty{padding:20px}
+.report-dialog a{color:#355a37;text-decoration:underline}
+.report-dialog button:disabled{opacity:.5;cursor:wait}
+/* EDIT BY NADA: Disabled landing actions must communicate unavailable session/permission state. */
+.action-btn:disabled{opacity:.55;cursor:not-allowed}
+@media(prefers-reduced-motion:reduce){.report-dialog *{animation:none!important;transition:none!important}}

@@ -1,0 +1,52 @@
+{
+  "dataClassification": "synthetic",
+  "reports": [
+    {
+      "_id": "SYN-INSTALL-001",
+      "reportNumber": "SYN-INSTALL-001",
+      "companyId": "SYN-COMPANY-001",
+      "installationDate": "2026-11-10",
+      "employeeName": "Synthetic Technician One",
+      "jobTitle": "Synthetic Field Technician",
+      "createdByName": "Synthetic Operator",
+      "status": "completed",
+      "items": [{ "unitId": "SYN-UNIT-001", "imei": "SYN-IMEI-001", "serialNumber": "SYN-SERIAL-001", "simNumber": "SYN-SIM-001", "notes": "Synthetic fixture record." }]
+    },
+    {
+      "_id": "SYN-INSTALL-002",
+      "reportNumber": "SYN-INSTALL-002",
+      "companyId": "SYN-COMPANY-001",
+      "installationDate": "2026-11-12",
+      "employeeName": "Synthetic Technician Two",
+      "jobTitle": "Synthetic Field Technician",
+      "createdByName": "Synthetic Operator",
+      "status": "in_progress",
+      "items": [{ "unitId": "SYN-UNIT-003", "imei": "SYN-IMEI-003", "serialNumber": "SYN-SERIAL-003", "simNumber": "SYN-SIM-003", "notes": "Synthetic installation awaiting final signal check." }]
+    },
+    {
+      "_id": "SYN-INSTALL-003",
+      "reportNumber": "SYN-INSTALL-003",
+      "companyId": "SYN-COMPANY-002",
+      "installationDate": "2026-11-15",
+      "employeeName": "Synthetic Technician One",
+      "jobTitle": "Synthetic Field Technician",
+      "createdByName": "Synthetic Operator",
+      "status": "scheduled",
+      "items": [
+        { "unitId": "SYN-UNIT-018", "imei": "SYN-IMEI-018", "serialNumber": "SYN-SERIAL-018", "simNumber": "SYN-SIM-018", "notes": "Synthetic fixture record." },
+        { "unitId": "SYN-UNIT-019", "imei": "SYN-IMEI-019", "serialNumber": "SYN-SERIAL-019", "simNumber": "SYN-SIM-019", "notes": "Synthetic fixture record." }
+      ]
+    },
+    {
+      "_id": "SYN-INSTALL-004",
+      "reportNumber": "SYN-INSTALL-004",
+      "companyId": "SYN-COMPANY-002",
+      "installationDate": "2026-11-17",
+      "employeeName": "Synthetic Technician Two",
+      "jobTitle": "Synthetic Field Technician",
+      "createdByName": "Synthetic Operator",
+      "status": "completed",
+      "items": [{ "unitId": "SYN-UNIT-020", "imei": "SYN-IMEI-020", "serialNumber": "SYN-SERIAL-020", "simNumber": "SYN-SIM-020", "notes": "Synthetic GPS installation verified." }]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "dataClassification": "synthetic",
+  "users": [
+    {
+      "id": "SYN-USER-ADMIN",
+      "username": "admin@example.test",
+      "email": "admin@example.test",
+      "displayName": "Test Admin",
+      "role": "admin",
+      "passwordSalt": "observer-fixture-salt-v1",
+      "passwordHash": "4062d378042a02803c5a2b2171cb6a906270aaa922cacd8e6f80374db8b8061c",
+      "employeeRole": "admin"
+    },
+    {
+      "id": "SYN-USER-ADMIN-NADA",
+      "username": "admin@gmail.com",
+      "email": "admin@gmail.com",
+      "displayName": "Development Test Admin",
+      "role": "admin",
+      "passwordSalt": "observer-test-admin-nada-v1",
+      "passwordHash": "b438e13e03da59129621c884032bef02b10dee8feeea2e07c589a0c79bdf9846",
+      "employeeRole": "technical_support"
+    },
+    {
+      "id": "SYN-USER-CUSTOMER-A",
+      "username": "customer-a@example.test",
+      "email": "customer-a@example.test",
+      "displayName": "Synthetic Customer A",
+      "role": "customer",
+      "accountId": "SYN-ACCOUNT-002",
+      "passwordSalt": "observer-test-customer-a-v1",
+      "passwordHash": "44e255e14c2c675916eaef3ef72f6e6f2ebd12ebd3c50834257ab67de5c4d1ad"
+    },
+    {
+      "id": "SYN-USER-CUSTOMER-B",
+      "username": "customer-b@example.test",
+      "email": "customer-b@example.test",
+      "displayName": "Synthetic Customer B",
+      "role": "customer",
+      "accountId": "SYN-ACCOUNT-003",
+      "passwordSalt": "observer-test-customer-b-v1",
+      "passwordHash": "9eb09127f7de53bf4fc8442b3e41bf861c1cf75911651c9f155e830b26e85e61"
+    },
+    {
+      "id": "SYN-USER-NADA",
+      "username": "nada@gmail.com",
+      "email": "nada@gmail.com",
+      "displayName": "Nada Test Customer",
+      "role": "customer",
+      "accountId": "SYN-ACCOUNT-004",
+      "passwordSalt": "observer-test-nada-v1",
+      "passwordHash": "5af18d7c60f639f0d56efddaee83f351a10268340681d11861e7948323954e9d"
+    },
+    {
+      "id": "SYN-USER-WORKFLOW-SUPPORT",
+      "username": "demo.support@observer.test",
+      "email": "demo.support@observer.test",
+      "displayName": "Demo Support",
+      "role": "admin",
+      "passwordSalt": "ee0a0e012a8ad0672d4395d67e5febfc",
+      "passwordHash": "87a7d9bb3327cd7038f32623200ff05d7b6a1568b48dcbc757b24738b8e3a2ec",
+      "employeeRole": "technical_support"
+    },
+    {
+      "id": "SYN-USER-WORKFLOW-TECH",
+      "username": "demo.technician@observer.test",
+      "email": "demo.technician@observer.test",
+      "displayName": "Demo Technician",
+      "role": "admin",
+      "passwordSalt": "3ab24169eaa1cdba5f3b0034c2da362f",
+      "passwordHash": "a9e58570af6e64060a1c81dce90ffbbd33beeab7973ad8ed0d7561b60706934d",
+      "employeeRole": "technical_support"
+    },
+    {
+      "id": "SYN-USER-WORKFLOW-REVIEW",
+      "username": "demo.reviewer@observer.test",
+      "email": "demo.reviewer@observer.test",
+      "displayName": "Demo Reviewer",
+      "role": "admin",
+      "passwordSalt": "d6732b9560bf67ec6301326fde62e480",
+      "passwordHash": "4628566658897c96955737a95cd27a5a6b5287caa0c4207f3a065c67ddf5014f",
+      "employeeRole": "technical_support"
+    },
+    {
+      "id": "SYN-USER-WORKFLOW-TECH2",
+      "displayName": "Demo Technician Two",
+      "username": "demo.technician2@observer.test",
+      "email": "demo.technician2@observer.test",
+      "role": "admin",
+      "passwordSalt": "48178122210454a9feb4d22267f6ffc4",
+      "passwordHash": "b837739c38e798cebd8ef7b2793c4b0b3d02c0559d1f7d814e0301e3ab952735",
+      "employeeRole": "technical_support"
+    }
+  ]
+}

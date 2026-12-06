@@ -1,0 +1,18 @@
+{
+  "dataClassification": "synthetic-development-test-only",
+  "scopeEmail": "admin@gmail.com",
+  "technicians": [
+    {
+      "id": "SYN-TS-TEST-TECH-001",
+      "displayName": "Omar Nabil (Test Technician)",
+      "phone": "+20 100 000 0201",
+      "availability": "Available · Development/Test only"
+    },
+    {
+      "id": "SYN-TS-TEST-TECH-002",
+      "displayName": "Salma Adel (Test Technician)",
+      "phone": "+20 100 000 0202",
+      "availability": "Available · Development/Test only"
+    }
+  ]
+}

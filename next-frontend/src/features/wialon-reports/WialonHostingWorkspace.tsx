@@ -1,0 +1,9 @@
+"use client";
+/* eslint-disable @next/next/no-css-tags */
+// EDIT BY NADA: Authenticated Wialon Hosting entry page with an explicit outbound link and no automatic external request.
+import AllUnitsSidebar from "@/features/all-units/AllUnitsSidebar";
+import WorkspaceHeader from "@/features/operations/WorkspaceHeader";
+import { ReportSessionProvider, useReportSession } from "@/features/observer-reports/ReportSession";
+import type { SessionUser } from "@/features/observer-reports/report-api";
+export default function WialonHostingWorkspace() { return <ReportSessionProvider><Workspace /></ReportSessionProvider>; }
+function Workspace() { const { user, loading, error, retry } = useReportSession(); return <main id="operations-app" className="preview-shell operations-app operations-app--wialon-hosting" lang="en" dir="ltr"><link rel="stylesheet" href="/observer-assets/shell.css" /><link rel="stylesheet" href="/observer-assets/all-units.css" /><link rel="stylesheet" href="/observer-assets/operations.css" /><AllUnitsSidebar user={user as SessionUser | null} onRetry={retry} busy={loading} activePath="/wialon-hosting.html" /><section className="operations-content"><WorkspaceHeader title="Wialon Hosting" subtitle="Open the authorised Wialon Hosting console in a separate tab." user={user} />{!loading && !user ? <section className="operations-feedback" role="alert"><div><strong>This workspace is unavailable.</strong><span>{error || "Sign in to open Wialon Hosting."}</span></div><button onClick={retry}>Retry</button></section> : <section className="operations-panel"><h2>External hosting console</h2><p>Observer does not pass credentials, tokens, or fleet data through this page. Sign in to Wialon Hosting using your approved account.</p><a className="operations-link" href="https://hosting.wialon.eu/?lang=en" target="_blank" rel="noopener noreferrer">Open Wialon Hosting</a></section>}</section></main>; }

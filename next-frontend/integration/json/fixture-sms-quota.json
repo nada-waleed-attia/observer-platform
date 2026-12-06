@@ -1,0 +1,8 @@
+{
+  "dataClassification": "synthetic",
+  "fixtureRevision": "sms-json-2026-12-02-v1",
+  "settings": {
+    "totalContracted": 100,
+    "renewalDay": 11
+  }
+}

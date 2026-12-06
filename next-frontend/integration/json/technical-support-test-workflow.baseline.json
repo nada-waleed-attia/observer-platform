@@ -1,0 +1,18 @@
+{
+  "dataClassification": "synthetic-development-test-only",
+  "scopeEmail": "admin@gmail.com",
+  "ticket": {
+    "id": "SYN-TICKET-900",
+    "ticketNumber": "SYN-TICKET-900",
+    "createdAt": "2026-11-23T08:00:00.000Z",
+    "unitIds": ["SYN-UNIT-TS-TEST-001"],
+    "accountId": "SYN-ACCOUNT-TS-TEST-ADMIN",
+    "status": "new",
+    "priority": "medium",
+    "title": "Development test: offline unit workflow",
+    "description": "Development-only end-to-end Technical Support workflow test.",
+    "activity": [{ "id": "SYN-TICKET-900-ACT-001", "occurredAt": "2026-11-23T08:00:00.000Z", "status": "new", "message": "Synthetic Development test ticket created.", "customerVisible": false }],
+    "ownerId": null,
+    "unitWorkflow": []
+  }
+}

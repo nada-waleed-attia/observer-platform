@@ -1,0 +1,15 @@
+{
+  "dataClassification": "synthetic-development-test-only",
+  "scopeEmail": "admin@gmail.com",
+  "customers": [
+    {
+      "id": "SYN-TS-TEST-CUSTOMER-001",
+      "accountId": "SYN-ACCOUNT-TS-TEST-ADMIN",
+      "name": "Development Fleet Customer",
+      "companyName": "Development Fleet Account",
+      "contactPerson": "Mariam Hassan",
+      "phone": "+20 100 000 0101",
+      "email": "development-fleet@example.test"
+    }
+  ]
+}

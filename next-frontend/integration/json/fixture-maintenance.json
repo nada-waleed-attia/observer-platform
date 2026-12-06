@@ -1,0 +1,31 @@
+{
+  "dataClassification": "synthetic",
+  "requests": [
+    {
+      "_id": "SYN-MAINT-001",
+      "requestNumber": "SYN-MAINT-001",
+      "title": "Synthetic sample: inspect tracking unit",
+      "description": "Development fixture only. Review the unit power and antenna connection.",
+      "priority": "high",
+      "status": "pending",
+      "vehicleIds": ["SYN-UNIT-001"],
+      "createdAt": "2026-11-15T10:00:00.000Z",
+      "messages": [],
+      "history": []
+    },
+    {
+      "_id": "SYN-MAINT-002",
+      "requestNumber": "SYN-MAINT-002",
+      "title": "Synthetic sample: check device wiring",
+      "description": "Development fixture only. Confirm the wiring is secure.",
+      "priority": "medium",
+      "status": "in_progress",
+      "vehicleIds": ["SYN-UNIT-002"],
+      "createdAt": "2026-11-12T14:30:00.000Z",
+      "assignedTo": "SYN-TECH-001",
+      "assignedToName": "Synthetic Technician One",
+      "messages": [],
+      "history": []
+    }
+  ]
+}

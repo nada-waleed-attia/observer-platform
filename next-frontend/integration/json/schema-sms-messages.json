@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-synthetic-sms-messages",
+  "title": "Synthetic SMS and WhatsApp history fixtures",
+  "type": "object",
+  "required": ["dataClassification", "messages"],
+  "properties": {
+    "dataClassification": { "const": "synthetic" },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "createdAt", "recipient", "unitId", "channel", "source", "status", "message"],
+        "properties": {
+          "id": { "type": "string" },
+          "createdAt": { "type": "string", "format": "date-time" },
+          "recipient": { "type": "string" },
+          "unitId": { "type": "string" },
+          "channel": { "enum": ["sms", "whatsapp"] },
+          "source": { "enum": ["unit", "saved_group", "manual", "alert"] },
+          "status": { "enum": ["sent", "failed", "pending", "simulated"] },
+          "message": { "type": "string" }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

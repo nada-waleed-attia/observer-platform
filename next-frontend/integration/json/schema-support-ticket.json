@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-support-ticket-proposal",
+  "title": "Support ticket data shape (proposed, not a Backend contract)",
+  "type": "object",
+  "required": ["id", "ticketNumber", "createdAt", "unitIds", "units", "status", "description"],
+  "properties": {
+    "id": { "type": "string" },
+    "ticketNumber": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "unitIds": { "type": "array", "items": { "type": "string" } },
+    "units": { "type": "array", "items": { "type": "object" } },
+    "status": { "enum": ["new", "working", "onsite_request", "resolved"] },
+    "priority": { "enum": ["low", "medium", "high", "critical"] },
+    "description": { "type": "string" },
+    "activity": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "occurredAt", "customerVisible"],
+        "properties": {
+          "id": { "type": "string" },
+          "occurredAt": { "type": "string", "format": "date-time" },
+          "status": { "enum": ["new", "working", "onsite_request", "resolved"] },
+          "message": { "type": "string" },
+          "customerVisible": { "type": "boolean" }
+        }
+      }
+    },
+    "onsite": {
+      "type": "object",
+      "properties": {
+        "technician": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string" },
+            "displayName": { "type": "string" },
+            "phone": { "type": "string" }
+          }
+        },
+        "visitAt": { "type": "string", "format": "date-time" },
+        "locationLabel": { "type": "string" },
+        "mapUrl": { "type": "string", "format": "uri" }
+      }
+    }
+  },
+  "additionalProperties": true
+}

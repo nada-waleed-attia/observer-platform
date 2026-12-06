@@ -1,0 +1,21 @@
+{
+    "name":  "observer-platform-frontend",
+    "version":  "1.0.0",
+    "private":  true,
+    "workspaces":  [
+                       "next-frontend"
+                   ],
+    "scripts":  {
+                    "dev":  "npm run dev --workspace next-frontend -- --hostname 127.0.0.1 --port 3001",
+                    "build":  "npm run build --workspace next-frontend",
+                    "start":  "npm run start --workspace next-frontend",
+                    "lint":  "npm run lint --workspace next-frontend"
+                },
+    "engines":  {
+                    "node":  "\u003e=20.9.0"
+                },
+    "dependencies":  {
+                         "pdfkit":  "^0.20.2",
+                         "jszip":  "^3.10.2"
+                     }
+}

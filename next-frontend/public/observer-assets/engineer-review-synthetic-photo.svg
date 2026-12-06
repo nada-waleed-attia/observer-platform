@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <!-- EDIT BY NADA: Generated local placeholder for synthetic Engineer Review fixtures; not a technician upload. -->
+  <title id="title">Synthetic repair photo preview</title>
+  <desc id="description">A clearly labeled illustration used instead of a real customer or technician photo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fbf4"/>
+      <stop offset="1" stop-color="#dfead6"/>
+    </linearGradient>
+    <linearGradient id="device" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#435b4c"/>
+      <stop offset="1" stop-color="#263b32"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#background)"/>
+  <rect x="76" y="58" width="808" height="424" rx="32" fill="#ffffff" stroke="#bfd2b3" stroke-width="4"/>
+  <path d="M170 333c77-76 169-92 255-44 66 37 103 43 159 0 75-58 143-54 206 4v115H170z" fill="#eaf1e4"/>
+  <rect x="372" y="154" width="216" height="174" rx="26" fill="url(#device)"/>
+  <rect x="400" y="182" width="160" height="98" rx="13" fill="#d5e0d1"/>
+  <circle cx="480" cy="230" r="25" fill="#7fa06d"/>
+  <path d="m469 230 8 8 17-20" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <rect x="444" y="305" width="72" height="10" rx="5" fill="#9eb398"/>
+  <rect x="183" y="94" width="244" height="40" rx="20" fill="#fff5d9" stroke="#d6c890"/>
+  <text x="305" y="121" fill="#735f2d" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">SYNTHETIC IMAGE PREVIEW</text>
+  <text x="480" y="405" fill="#35573d" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">Illustrative fixture — no real upload</text>
+  <text x="480" y="439" fill="#73856c" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">Replace only after the Mobile photo contract is approved</text>
+</svg>

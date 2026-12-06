@@ -1,0 +1,16 @@
+{
+  "dataClassification": "synthetic-development-test-only",
+  "scopeEmail": "admin@gmail.com",
+  "units": [
+    {
+      "id": "SYN-UNIT-TS-TEST-001",
+      "accountId": "SYN-ACCOUNT-TS-TEST-ADMIN",
+      "customerId": "SYN-TS-TEST-CUSTOMER-001",
+      "name": "Development Unit Alpha",
+      "deviceId": "DEV-ALPHA-001",
+      "connectionStatus": "offline",
+      "offlineDurationHours": 30,
+      "lastCommunicationAt": "2026-11-21T08:00:00.000Z"
+    }
+  ]
+}

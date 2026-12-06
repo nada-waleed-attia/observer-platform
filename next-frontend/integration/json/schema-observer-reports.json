@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observer-fleet-synthetic-observer-reports",
+  "title": "Synthetic Observer report fixtures",
+  "type": "object",
+  "required": ["dataClassification", "reports"],
+  "properties": {
+    "dataClassification": { "const": "synthetic" },
+    "reports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "category", "period", "generatedAt", "unitIds"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "period": { "type": "string" },
+          "generatedAt": { "type": "string", "format": "date-time" },
+          "unitIds": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

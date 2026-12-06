@@ -1,0 +1,61 @@
+{
+  "dataClassification": "synthetic",
+  "contacts": [
+    {
+      "id": "SYN-SMS-CONTACT-001",
+      "name": "Demo Dispatch",
+      "phoneNumber": "12025550101",
+      "group": "Operations",
+      "accountId": "SYN-ACCOUNT-004"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-002",
+      "name": "Demo Maintenance Team",
+      "phoneNumber": "12025550102",
+      "group": "Maintenance",
+      "accountId": "SYN-ACCOUNT-004"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-003",
+      "name": "Demo Customer Care",
+      "phoneNumber": "12025550103",
+      "group": "Support",
+      "accountId": "SYN-ACCOUNT-004"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-004",
+      "name": "Demo Field Supervisor",
+      "phoneNumber": "12025550104",
+      "group": "Field team",
+      "accountId": "SYN-ACCOUNT-004"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-005",
+      "name": "Demo Fleet Coordinator",
+      "phoneNumber": "12025550105",
+      "group": "Operations",
+      "accountId": "SYN-ACCOUNT-001"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-006",
+      "name": "Demo Workshop",
+      "phoneNumber": "12025550106",
+      "group": "Maintenance",
+      "accountId": "SYN-ACCOUNT-001"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-007",
+      "name": "Demo Regional Office",
+      "phoneNumber": "12025550107",
+      "group": "Operations",
+      "accountId": "SYN-ACCOUNT-002"
+    },
+    {
+      "id": "SYN-SMS-CONTACT-008",
+      "name": "Demo Installation Team",
+      "phoneNumber": "12025550108",
+      "group": "Installations",
+      "accountId": "SYN-ACCOUNT-002"
+    }
+  ]
+}

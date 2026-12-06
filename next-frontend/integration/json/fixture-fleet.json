@@ -1,0 +1,18 @@
+{
+  "dataClassification": "synthetic",
+  "unitIds": [
+    "SYN-UNIT-001", "SYN-UNIT-002", "SYN-UNIT-003", "SYN-UNIT-004", "SYN-UNIT-005",
+    "SYN-UNIT-006", "SYN-UNIT-007", "SYN-UNIT-008", "SYN-UNIT-009", "SYN-UNIT-010",
+    "SYN-UNIT-011", "SYN-UNIT-012", "SYN-UNIT-013", "SYN-UNIT-014", "SYN-UNIT-015",
+    "SYN-UNIT-016", "SYN-UNIT-017", "SYN-UNIT-018", "SYN-UNIT-019", "SYN-UNIT-020",
+    "SYN-UNIT-021", "SYN-UNIT-022", "SYN-UNIT-023", "SYN-UNIT-024"
+  ],
+  "counters": {
+    "totalUnits": 24,
+    "onlineUnits": 16,
+    "offlineUnits": 8,
+    "noDataUnits": 4,
+    "lowBatteryUnits": 3,
+    "batteryZeroUnits": 1
+  }
+}

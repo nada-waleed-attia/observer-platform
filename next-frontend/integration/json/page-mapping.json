@@ -1,0 +1,17 @@
+{
+  "status": "frontend proposal; obtain Backend and product approval before use",
+  "pages": {
+    "Dashboard": { "fixtures": ["fleet.unitIds", "fleet.counters", "entities.units", "maintenance.requests"], "mapping": "Development-only read-only summary; Production keeps its existing dashboard adapter." },
+    "All Units": { "fixtures": ["fleet.unitIds", "fleet.counters", "entities.units", "entities.accounts"], "mapping": "Development-only read-only fleet table; units join shared account and status readings by stable IDs." },
+    "Observer Reports": { "fixtures": ["observer-reports.reports", "entities.units", "entities.accounts"], "mapping": "Development-only sample catalog and report rows; no session, export, or report API fallback." },
+    "SMS / WhatsApp": { "fixtures": ["sms-messages.messages", "entities.units"], "mapping": "Development-only read-only message history with reserved test recipients; sending and contact operations are not simulated." },
+    "Customer Support Tickets": { "fixtures": ["support-tickets.eligibleOfflineUnitIds", "support-tickets.tickets", "entities.units"], "mapping": "Support ticket contracts; unit references resolve through shared entities; customer view omits internal-only activity." },
+    "Technical Support": { "fixtures": ["support-tickets.tickets", "entities.accounts", "entities.technicians", "entities.units"], "mapping": "Technical support adapter joins shared ticket references to account, unit, technician, status, and activity view models." },
+    "Maintenance Requests": { "fixtures": ["maintenance.requests", "entities.units"], "mapping": "Existing maintenance view models; vehicle references resolve through shared entities." },
+    "Installations": { "fixtures": ["installations.reports", "entities.companies", "entities.units"], "mapping": "Existing installation view models; company and unit references resolve through shared entities." },
+    "Maintenance Report": { "fixtures": ["maintenance-reports.reports", "entities.companies", "entities.units", "entities.technicians"], "mapping": "Existing report view models; company, technician and unit references are shared rather than copied." },
+    "Engineer Review": { "fixtures": ["engineer-review.visits", "support-tickets.tickets", "entities.units", "entities.accounts", "entities.technicians"], "mapping": "The current Development workspace is assembled from locally saved support-ticket workflows and shared unit/account references; review decisions are submitted through the local Development API and persisted in local JSON. Static Engineer Review fixture data is not the source of this saved-ticket workflow." },
+    "Technician Mobile preparation": { "fixtures": ["engineer-review.visits", "support-tickets.tickets", "entities.accounts", "entities.technicians", "entities.units"], "mapping": "Preparation only; no Mobile page, Mobile upload, or Mobile action is implemented. Local Development web repair-photo upload/storage is separate and does not establish a Mobile integration." }
+  },
+  "approvalNeeded": ["field ownership", "required vs optional fields", "request and response envelopes", "authorization", "mutation rules", "notification side effects"]
+}

@@ -1,0 +1,37 @@
+{
+  "dataClassification": "synthetic",
+  "visits": [
+    {
+      "id": "SYN-VISIT-001",
+      "ticketId": "SYN-TICKET-003",
+      "technicianId": "SYN-TECH-001",
+      "visitDate": "2026-11-17",
+      "visitTime": "09:00",
+      "locationLabel": "Synthetic workshop location A",
+      "units": [
+        { "unitId": "SYN-UNIT-004", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:10:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:20:00.000Z" }] },
+        { "unitId": "SYN-UNIT-005", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:15:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:25:00.000Z" }] },
+        { "unitId": "SYN-UNIT-006", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:20:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:30:00.000Z" }] },
+        { "unitId": "SYN-UNIT-007", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:25:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:35:00.000Z" }] },
+        { "unitId": "SYN-UNIT-008", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:30:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:40:00.000Z" }] },
+        { "unitId": "SYN-UNIT-009", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:35:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:45:00.000Z" }] },
+        { "unitId": "SYN-UNIT-010", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:40:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:50:00.000Z" }] },
+        { "unitId": "SYN-UNIT-011", "status": "Approved", "technicianCompletedAt": "2026-11-17T09:45:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [{ "decision": "Approved", "reviewerId": null, "reviewerName": null, "decidedAt": "2026-11-17T09:55:00.000Z" }] },
+        { "unitId": "SYN-UNIT-012", "status": "Pending Review", "technicianCompletedAt": "2026-11-17T10:00:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [] },
+        { "unitId": "SYN-UNIT-013", "status": "Pending Review", "technicianCompletedAt": "2026-11-17T10:05:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic repair note for fixture review.", "reviewHistory": [] }
+      ]
+    },
+    {
+      "id": "SYN-VISIT-002",
+      "ticketId": "SYN-TICKET-004",
+      "technicianId": "SYN-TECH-001",
+      "visitDate": "2026-11-18",
+      "visitTime": "11:30",
+      "locationLabel": "Synthetic workshop location B",
+      "units": [
+        { "unitId": "SYN-UNIT-014", "status": "Completed by Technician", "technicianCompletedAt": "2026-11-17T10:15:00.000Z", "photoUrl": "/observer-assets/engineer-review-synthetic-photo.svg", "repairNotes": "Synthetic completed repair awaiting submission to review.", "reviewHistory": [] },
+        { "unitId": "SYN-UNIT-015", "status": "Waiting for Technician", "reviewHistory": [] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "contractStatus": "proposal-only",
+  "description": "Illustrative read model only; not an approved Backend response.",
+  "data": {
+    "ticket": {
+      "id": "Backend-assigned identifier",
+      "ticketNumber": "Backend-assigned reference",
+      "status": "Backend-approved status",
+      "createdAt": "ISO-8601 timestamp",
+      "account": { "id": "Backend-assigned account reference", "name": "Backend-provided display name" },
+      "units": [{ "id": "Backend-assigned unit reference", "name": "Backend-provided unit name" }],
+      "activity": []
+    }
+  }
+}

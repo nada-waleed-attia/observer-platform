@@ -1,0 +1,97 @@
+/* EDIT BY NADA: Maintenance Report extensions to the existing Installations/operations design; no legacy page CSS. */
+.maintenance-report-app .maintenance-report-content { min-width:0; }
+.maintenance-report-app .maintenance-report-toolbar { justify-content:space-between; align-items:center; }
+.maintenance-report-app .maintenance-report-toolbar h2 { margin:0; color:#315b3d; font-size:20px; }
+.maintenance-report-app .maintenance-report-toolbar p { margin:5px 0 0; color:#6d815f; font-size:13px; }
+.maintenance-report-app .new-btn svg,.maintenance-report-app .back-btn svg { width:20px; height:20px; flex:none; }
+.maintenance-report-app .filters label { display:grid; flex:1 1 150px; gap:7px; min-width:0; color:#5d7659; font-size:13px; font-weight:800; }
+.maintenance-report-app .filters label:has(#filter-search) { flex:2 1 190px; }
+.maintenance-report-app .filters input,.maintenance-report-app .filters select { width:100%; min-width:0; font-size:16px; font-weight:400; }
+.maintenance-report-app .filters .refresh-btn { align-self:end; }
+.maintenance-report-app .reports { grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr)); }
+.maintenance-report-app .report-card { min-width:0; cursor:default; text-align:start; }
+.maintenance-report-app .report-header { align-items:center; }
+.maintenance-report-app .report-meta { color:#6b815f; font-size:12px; }
+.maintenance-report-app .report-company { overflow-wrap:anywhere; }
+.maintenance-report-app .maintenance-report-table-wrap { overflow:auto; margin:15px 0; border:1px solid #d0dfc3; border-radius:12px; }
+.maintenance-report-app .maintenance-report-table { width:100%; table-layout:fixed; border-collapse:separate; border-spacing:0; font-size:12px; }
+.maintenance-report-app .maintenance-report-table th,.maintenance-report-app .maintenance-report-table td { padding:11px 12px; text-align:start; overflow-wrap:anywhere; border-bottom:1px solid #dce6d4; }
+.maintenance-report-app .maintenance-report-table th { color:#385c3d; background:#e6efdc; font-weight:800; }
+.maintenance-report-app .maintenance-report-table td { color:#405343; background:#fffef9; }
+.maintenance-report-app .maintenance-report-table tbody tr:nth-child(even) td { background:#f4f7ee; }
+.maintenance-report-app .maintenance-report-table tbody tr:hover td { background:#eaf2e2; }
+.maintenance-report-app .maintenance-report-table tbody tr:last-child td { border-bottom:0; }
+.maintenance-report-app .report-footer { display:flex; flex-direction:column; align-items:stretch; gap:12px; }
+.maintenance-report-app .report-actions { margin:0; gap:8px; }
+.maintenance-report-app .btn-sm,.maintenance-report-app .add-vehicle-btn,.maintenance-report-app .manual-toggle-btn,.maintenance-report-app .scan-btn,.maintenance-report-app .scan-modal-actions button { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:38px; padding:8px 11px; border:1px solid #bfd3af; border-radius:10px; background:#f8fbed; color:#486d49; font:inherit; font-size:12px; font-weight:800; cursor:pointer; }
+.maintenance-report-app .btn-sm svg,.maintenance-report-app .manual-toggle-btn svg { width:16px; height:16px; }
+.maintenance-report-app .btn-sm:hover,.maintenance-report-app .add-vehicle-btn:hover,.maintenance-report-app .manual-toggle-btn:hover,.maintenance-report-app .scan-btn:hover,.maintenance-report-app .scan-modal-actions button:hover { color:#31553a; border-color:#91ae7d; background:#eaf2e0; }
+.maintenance-report-app .btn-del { background:#f4e9df; color:#865b49; border-color:#dcc5b3; }
+.maintenance-report-app .btn-del:hover { background:#eddccd; color:#865b49; border-color:#c9aa94; }
+.maintenance-report-app .empty { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; min-height:200px; }
+.maintenance-report-app .empty svg { width:34px; height:34px; color:#81966d; }
+.maintenance-report-app .maintenance-report-success { display:flex; align-items:center; gap:10px; max-width:1500px; margin:0 auto 20px; padding:14px 18px; border:1px solid #bfd3af; border-radius:13px; color:#3b6846; background:#edf5e8; font-size:14px; }
+.maintenance-report-app .maintenance-report-success svg { width:20px; height:20px; }
+.maintenance-report-app .modal { z-index:100; }
+.maintenance-report-app .modal-content { text-align:start; }
+/* EDIT BY NADA: Keep the existing right-hand close control clear of the English LTR heading. */
+.maintenance-report-app .modal-header { padding-inline-end:36px; margin-bottom:20px; }
+.maintenance-report-app .modal-header h2 { margin:0 0 8px; font-size:23px; }
+.maintenance-report-app .modal-header p { margin:0; color:#6d815f; font-size:13px; }
+.maintenance-report-app #report-form { margin:0; padding:0; border:0; border-radius:0; background:transparent; box-shadow:none; }
+.maintenance-report-app .field-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.maintenance-report-app .field { min-width:0; margin:0 0 16px; }
+.maintenance-report-app .field label { display:block; margin:0 0 7px; color:#5d7659; font-size:13px; font-weight:800; }
+.maintenance-report-app .field input,.maintenance-report-app .field select,.maintenance-report-app .field textarea { display:block; width:100%; min-width:0; font-size:13px; font-weight:800; }
+.maintenance-report-app .field textarea { min-height:85px; }
+.maintenance-report-app .field input::placeholder,.maintenance-report-app .field textarea::placeholder,.maintenance-report-app .filters input::placeholder { color:#819477; opacity:1; }
+.maintenance-report-app .section-label { display:flex; align-items:center; gap:8px; margin:22px 0 14px; padding-bottom:10px; border-bottom:1px solid #d0dfc3; color:#315b3d; font-size:14px; font-weight:800; }
+.maintenance-report-app .section-label svg { width:18px; height:18px; }
+.maintenance-report-app .vehicle-row { padding:18px; margin-bottom:16px; border:1px solid #c6d8b9; border-radius:16px; background:#fffef9; }
+.maintenance-report-app .vehicle-row-head { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:16px; }
+.maintenance-report-app .idx { display:inline-flex; padding:5px 9px; border:1px solid #cddcba; border-radius:8px; color:#6c8255; background:#eaf1de; font-size:12px; font-weight:800; }
+.maintenance-report-app .remove-row { padding:5px 8px; border:0; border-radius:8px; color:#865b49; background:#f4e9df; font:inherit; font-size:12px; cursor:pointer; }
+.maintenance-report-app .remove-row:hover { background:#eddccd; }
+.maintenance-report-app .vehicle-name-field,.maintenance-report-app .scan-field-row { display:flex; align-items:flex-end; gap:10px; }
+.maintenance-report-app .scan-field-row { margin-bottom:16px; }
+.maintenance-report-app .vehicle-name-field .field,.maintenance-report-app .scan-field-row .field { flex:1; min-width:0; margin:0; }
+.maintenance-report-app .manual-toggle-btn,.maintenance-report-app .scan-btn { min-height:43px; flex:none; }
+.maintenance-report-app .manual-toggle-btn.active { color:#315c3e; background:#e1efe1; border-color:#91ae7d; }
+.maintenance-report-app .manual-hint { display:none; color:#718961; font-size:12px; margin:8px 0 0; }
+.maintenance-report-app .manual-hint.show { display:block; }
+.maintenance-report-app .device-split { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:18px 0; }
+.maintenance-report-app .device-col { display:flex; flex-direction:column; min-width:0; padding:15px; border:1px solid #d0dfc3; border-radius:12px; background:#f4f8ee; }
+.maintenance-report-app .device-col.new { border-color:#aac89b; background:#edf5e8; }
+.maintenance-report-app .device-col-title { margin-bottom:16px; color:#486d49; font-size:13px; font-weight:800; }
+.maintenance-report-app .device-col .field:last-child { margin-bottom:0; }
+.maintenance-report-app .device-col input { direction:ltr; text-align:start; }
+.maintenance-report-app .photo-preview { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+/* EDIT BY NADA: Keep image removal inside the Maintenance Report preview grid without changing shared file controls. */
+.maintenance-report-app .photo-preview figure { position:relative; width:55px; height:55px; margin:0; }
+.maintenance-report-app .photo-preview img { width:55px; height:55px; object-fit:cover; border:1px solid #bfd3af; border-radius:10px; }
+.maintenance-report-app .photo-preview .remove-photo { position:absolute; top:-7px; right:-7px; display:grid; place-items:center; width:20px; height:20px; padding:0; border:1px solid #fff; border-radius:50%; color:#fff; background:#a45b56; font:800 15px/1 Arial,sans-serif; cursor:pointer; }
+.maintenance-report-app input[type=file] { padding:9px; font-size:12px; }
+.maintenance-report-app .add-vehicle-btn { width:100%; min-height:43px; border-style:dashed; }
+.maintenance-report-app .submit-btn { width:100%; margin-top:10px; }
+.maintenance-report-app .error-box { padding:12px 14px; margin-bottom:16px; border:1px solid #dcc5b3; border-radius:10px; background:#faf0e7; }
+.maintenance-report-app .scan-modal-overlay { display:none; z-index:110; }
+.maintenance-report-app .scan-modal-overlay.open { display:grid; }
+.maintenance-report-app .scan-modal-box { width:min(440px,100%); }
+.maintenance-report-app .scan-modal-box h2 { font-size:18px; padding-inline-end:0; }
+.maintenance-report-app #scan-reader { overflow:hidden; border-radius:12px; }
+.maintenance-report-app .scan-modal-actions { display:flex; justify-content:center; margin-top:18px; }
+.maintenance-report-app .operations-content button:focus-visible,.maintenance-report-app .operations-modal button:focus-visible,.maintenance-report-app input:focus-visible,.maintenance-report-app select:focus-visible,.maintenance-report-app textarea:focus-visible { outline:3px solid #91ae7d; outline-offset:2px; }
+.maintenance-report-app button:disabled { opacity:.55; cursor:wait; }
+.maintenance-report-app .new-btn:not(:disabled):hover,.maintenance-report-app .submit-btn:not(:disabled):hover { filter:brightness(1.04); }
+@media(max-width:640px) {
+  .maintenance-report-app .field-row,.maintenance-report-app .device-split { grid-template-columns:1fr; }
+  .maintenance-report-app .vehicle-name-field { align-items:stretch; flex-direction:column; }
+  .maintenance-report-app .vehicle-row { padding:14px; }
+}
+@media(max-width:520px) {
+  .maintenance-report-app .maintenance-report-toolbar>div,.maintenance-report-app .new-btn { width:100%; }
+  .maintenance-report-app .filters label { flex-basis:100%; }
+  .maintenance-report-app .filters label:has(#filter-search) { flex-basis:100%; }
+  .maintenance-report-app .report-actions .btn-sm { flex:1 1 auto; }
+  .maintenance-report-app .modal-header h2 { font-size:21px; }
+}

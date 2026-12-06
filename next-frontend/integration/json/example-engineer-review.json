@@ -1,0 +1,31 @@
+{
+  "classification": "illustrative frontend contract proposal; not an approved Backend or Mobile payload",
+  "unitReview": {
+    "unitId": "shared-entity-reference",
+    "visitId": "visit-reference",
+    "ticketId": "ticket-reference",
+    "status": "Pending Review",
+    "technicianCompletionTime": "ISO-8601 timestamp",
+    "repairPhoto": {
+      "storageReference": "Backend/Mobile-owned reference; representation and access rules require approval",
+      "capturedAt": "ISO-8601 timestamp"
+    },
+    "repairNotes": "Technician-submitted repair details"
+  },
+  "reviewDecision": {
+    "decision": "Approved or Needs Rework",
+    "reason": "Required for Needs Rework",
+    "reviewerIdentity": "Must come from the authenticated application session",
+    "decidedAt": "Server-confirmed timestamp required for production"
+  },
+  "approvalNeeded": [
+    "visit and ticket linkage",
+    "unit lifecycle transitions",
+    "photo upload, storage, retention and access",
+    "authenticated reviewer identity and authority",
+    "decision audit history",
+    "ticket resolution rule across all required units",
+    "mobile submission and retry semantics",
+    "request/response contracts and notification side effects"
+  ]
+}

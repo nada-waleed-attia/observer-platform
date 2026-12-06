@@ -1,0 +1,70 @@
+{
+  "dataClassification": "synthetic",
+  "reportCenter": {
+    "batteryThresholdMillivolts": 8000,
+    "offlineThresholdHours": 12,
+    "batteryRanges": [
+      { "value": "down", "label": "Battery Down · 0 V or below 8000 V" },
+      { "value": "zero", "label": "Zero only · 0 V" },
+      { "value": "low", "label": "Low only · above 0 V and below 8000 V" }
+    ],
+    "sensorColumns": [
+      { "key": "deviceType", "label": "Device Type" },
+      { "key": "deviceBatteryVolts", "label": "Internal battery" },
+      { "key": "batteryVolts", "label": "Battery" },
+      { "key": "mileageSensor", "label": "Mileage" },
+      { "key": "totalFuel", "label": "Total fuel" },
+      { "key": "fuelPercentage", "label": "Fuel %" },
+      { "key": "tankCapacity", "label": "Tank capacity" }
+    ],
+    "sensorReadings": [
+      { "unitId": "SYN-UNIT-001", "deviceBatteryVolts": 12100, "mileageSensor": 83421, "totalFuel": 320, "fuelLiters": 160, "fuelPercentage": 64, "fuelDetection": "Detected", "tankCapacity": 500 },
+      { "unitId": "SYN-UNIT-002", "deviceBatteryVolts": 11400, "mileageSensor": 102230, "totalFuel": 185, "fuelLiters": 92.5, "fuelPercentage": 37, "fuelDetection": "Detected", "tankCapacity": 500 },
+      { "unitId": "SYN-UNIT-003", "deviceBatteryVolts": 12400, "mileageSensor": 56210, "totalFuel": 410, "fuelLiters": 410, "fuelPercentage": 82, "fuelDetection": "Detected", "tankCapacity": 500 },
+      { "unitId": "SYN-UNIT-004", "deviceBatteryVolts": 11900, "mileageSensor": 0, "totalFuel": 0, "fuelLiters": 0, "fuelPercentage": 0, "fuelDetection": "No fuel signal", "tankCapacity": 350 },
+      { "unitId": "SYN-UNIT-005", "deviceBatteryVolts": 12300, "mileageSensor": 44321, "totalFuel": 275, "fuelLiters": 137.5, "fuelPercentage": 55, "fuelDetection": "Detected", "tankCapacity": 500 }
+    ]
+  },
+  "reports": [
+    {
+      "id": "SYN-OBS-REPORT-001",
+      "name": "Fleet status summary",
+      "category": "Fleet",
+      "period": "2026-11-01/2026-11-17",
+      "generatedAt": "2026-11-17T09:00:00.000Z",
+      "summary": "Synthetic fleet status across online, offline and no-data units.",
+      "unitIds": ["SYN-UNIT-001", "SYN-UNIT-003", "SYN-UNIT-018"],
+      "result": "3 units · 1 online · 2 offline"
+    },
+    {
+      "id": "SYN-OBS-REPORT-002",
+      "name": "Low battery review",
+      "category": "Battery",
+      "period": "2026-11-10/2026-11-17",
+      "generatedAt": "2026-11-17T09:20:00.000Z",
+      "summary": "Synthetic readings include low voltage and a 0V sample.",
+      "unitIds": ["SYN-UNIT-002", "SYN-UNIT-016", "SYN-UNIT-017", "SYN-UNIT-019"],
+      "result": "4 units · 3 low · 1 at 0V"
+    },
+    {
+      "id": "SYN-OBS-REPORT-003",
+      "name": "Regional installation activity",
+      "category": "Operations",
+      "period": "2026-11-10/2026-11-17",
+      "generatedAt": "2026-11-17T10:00:00.000Z",
+      "summary": "Synthetic installation records for both test companies.",
+      "unitIds": ["SYN-UNIT-001", "SYN-UNIT-018", "SYN-UNIT-020"],
+      "result": "4 installation reports · 5 unit records"
+    },
+    {
+      "id": "SYN-OBS-REPORT-004",
+      "name": "Maintenance outcomes",
+      "category": "Maintenance",
+      "period": "2026-11-09/2026-11-17",
+      "generatedAt": "2026-11-17T10:30:00.000Z",
+      "summary": "Synthetic maintenance report outcomes, including a required follow-up.",
+      "unitIds": ["SYN-UNIT-001", "SYN-UNIT-002", "SYN-UNIT-018", "SYN-UNIT-019", "SYN-UNIT-020"],
+      "result": "4 reports · 3 completed · 1 follow-up required"
+    }
+  ]
+}

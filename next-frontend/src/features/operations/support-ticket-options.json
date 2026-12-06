@@ -1,0 +1,30 @@
+{
+  "statuses": [
+    { "value": "new", "label": "New" },
+    { "value": "working", "label": "Working" },
+    { "value": "onsite_request", "label": "Onsite Request" },
+    { "value": "resolved", "label": "Closed" }
+  ],
+  "detailStatuses": [
+    { "value": "new", "label": "New" },
+    { "value": "working", "label": "Working" },
+    { "value": "onsite_request", "label": "Onsite Request" },
+    { "value": "resolved", "label": "Closed" }
+  ],
+  "priorities": {
+    "default": "medium",
+    "filters": [
+      { "value": "all", "label": "All Priority" },
+      { "value": "low", "label": "Low" },
+      { "value": "medium", "label": "Medium" },
+      { "value": "high", "label": "High" },
+      { "value": "critical", "label": "Critical" }
+    ],
+    "choices": [
+      { "value": "low", "label": "Low" },
+      { "value": "medium", "label": "Medium" },
+      { "value": "high", "label": "High" },
+      { "value": "critical", "label": "Critical" }
+    ]
+  }
+}

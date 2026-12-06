@@ -1,0 +1,13 @@
+{
+  "mode": "development-only synthetic fixtures",
+  "backendIntegration": "not started for these frontend adapters",
+  "apiContracts": "unconfirmed proposals",
+  "externalNotifications": "disabled",
+  "fixtureMutations": "no Backend save or external send; Development Engineer Review decisions are submitted through the local support-ticket API and persisted in local Development JSON",
+  "productionFixtures": "disabled",
+  "engineerReview": "local per-unit approval and rework flow implemented inside Technical Support; reviewer identity is synthetic in Development and is not externally verified by the Backend",
+  "engineerReviewEvidence": "static fixture imagery uses synthetic labeled placeholders; Development supports local web repair-photo upload/storage; production Mobile upload/storage integration is not implemented",
+  "ticketResolution": "local Development status changes to Resolved only when every assigned repair unit is Approved and every ticket unit is either customer-confirmed intentionally stopped or currently Online",
+  "technicianMobile": "preparation only; no page or Backend/Mobile submission",
+  "backendApprovalNeeded": ["reviewer authority and identity", "server-side timestamps and audit", "photo upload/storage/retention", "unit and visit lifecycle", "Mobile submission", "ticket resolution contract"]
+}

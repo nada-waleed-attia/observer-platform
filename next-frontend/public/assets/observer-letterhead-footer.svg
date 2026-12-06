@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100">
+  <path fill="#79bcb5" d="M0 46h1000v8H0z"/>
+  <path fill="#f3a429" d="M864 41h27l27 22h-27zM895 41h20l27 22h-20zM921 41h17l27 22h-17z"/>
+  <g fill="#173b50" stroke="#fff" stroke-width="2"><circle cx="126" cy="33" r="21"/><circle cx="463" cy="33" r="21"/><circle cx="710" cy="33" r="21"/></g>
+  <g fill="#ffc24b"><circle cx="126" cy="33" r="16"/><circle cx="463" cy="33" r="16"/><circle cx="710" cy="33" r="16"/></g>
+  <g fill="none" stroke="#173b50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m121 24-3 3c-1 4 6 14 11 14l3-3-4-4-2 2-5-6 2-2z"/>
+    <circle cx="463" cy="33" r="9"/><ellipse cx="463" cy="33" rx="4" ry="9"/><path d="M454 33h18m-16-5h14m-14 10h14"/>
+    <path d="M701 27h18v13h-18zm0 0 9 7 9-7"/>
+  </g>
+  <g fill="#20232a" font-family="Arial, sans-serif" font-size="17">
+    <text x="26" y="81">+2 010 2962 3727</text><text x="193" y="81">064 / 3912132</text>
+    <text x="463" y="81" text-anchor="middle">www.observer-eg.com</text>
+    <text x="710" y="81" text-anchor="middle">Info@observereg.com</text>
+  </g>
+</svg>
